@@ -21,7 +21,11 @@
         "background_background": "classic",
         "background_color": "#0f1513",
         "background_image": {
-          "url": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=1920&q=85"
+          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/nazaakat-basra-pearls.jpg",
+          "id": 148,
+          "size": "",
+          "alt": "",
+          "source": "library"
         },
         "background_position": "center center",
         "background_repeat": "no-repeat",
@@ -66,7 +70,8 @@
                   "unit": "px",
                   "size": 2
                 },
-                "css_classes": "cl-hero-subhead"
+                "css_classes": "cl-hero-subhead",
+                "typography_typography": "custom"
               }
             },
             {
@@ -99,7 +104,8 @@
                   "bottom": "16",
                   "left": "0",
                   "isLinked": false
-                }
+                },
+                "typography_typography": "custom"
               }
             },
             {
@@ -118,7 +124,8 @@
                 "typography_line_height": {
                   "unit": "em",
                   "size": 1.6
-                }
+                },
+                "typography_typography": "custom"
               }
             }
           ]
@@ -221,7 +228,8 @@
                         "typography_font_size": {
                           "unit": "px",
                           "size": 36
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -248,7 +256,8 @@
                           "bottom": "24",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -265,7 +274,8 @@
                         "typography_font_size": {
                           "unit": "px",
                           "size": 20
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -284,7 +294,8 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -309,7 +320,8 @@
                           "bottom": "6",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -328,7 +340,8 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -353,7 +366,8 @@
                           "bottom": "6",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -372,7 +386,8 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     }
                   ]
@@ -449,7 +464,8 @@
                           "bottom": "16",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {

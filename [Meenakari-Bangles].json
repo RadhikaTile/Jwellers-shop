@@ -21,7 +21,11 @@
         "background_background": "classic",
         "background_color": "#0f1513",
         "background_image": {
-          "url": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=1920&q=85"
+          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg",
+          "id": 146,
+          "size": "",
+          "alt": "",
+          "source": "library"
         },
         "background_position": "center center",
         "background_repeat": "no-repeat",
@@ -66,7 +70,8 @@
                   "unit": "px",
                   "size": 2
                 },
-                "css_classes": "cl-hero-subhead"
+                "css_classes": "cl-hero-subhead",
+                "typography_typography": "custom"
               }
             },
             {
@@ -99,7 +104,8 @@
                   "bottom": "16",
                   "left": "0",
                   "isLinked": false
-                }
+                },
+                "typography_typography": "custom"
               }
             },
             {
@@ -118,7 +124,8 @@
                 "typography_line_height": {
                   "unit": "em",
                   "size": 1.6
-                }
+                },
+                "typography_typography": "custom"
               }
             }
           ]
@@ -188,7 +195,8 @@
                   "bottom": "12",
                   "left": "0",
                   "isLinked": false
-                }
+                },
+                "typography_typography": "custom"
               }
             },
             {
@@ -216,7 +224,8 @@
                   "bottom": "30",
                   "left": "0",
                   "isLinked": false
-                }
+                },
+                "typography_typography": "custom"
               }
             },
             {
@@ -330,7 +339,8 @@
                         "typography_font_size": {
                           "unit": "px",
                           "size": 36
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -357,7 +367,8 @@
                           "bottom": "20",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -439,7 +450,9 @@
                           "bottom": "0",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom",
+                        "css_classes": "cl-btn-nowrap"
                       }
                     }
                   ]
@@ -473,8 +486,11 @@
                       "widgetType": "image",
                       "settings": {
                         "image": {
-                          "url": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=1000&q=85",
-                          "id": ""
+                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg",
+                          "id": 146,
+                          "size": "",
+                          "alt": "",
+                          "source": "library"
                         },
                         "caption": "",
                         "alt_text": "Screw-Lock Kada",

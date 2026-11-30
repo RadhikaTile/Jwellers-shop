@@ -56,7 +56,8 @@
                   "unit": "px",
                   "size": 12
                 },
-                "css_classes": "cl-ticker-widget"
+                "css_classes": "cl-ticker-widget",
+                "typography_typography": "custom"
               }
             },
             {
@@ -71,7 +72,8 @@
                 "typography_font_size": {
                   "unit": "px",
                   "size": 12
-                }
+                },
+                "typography_typography": "custom"
               }
             }
           ]
@@ -177,7 +179,8 @@
                     "link": {
                       "url": "index.html"
                     },
-                    "css_classes": "cl-brand-logo"
+                    "css_classes": "cl-brand-logo",
+                    "typography_typography": "custom"
                   }
                 }
               ]
@@ -228,7 +231,9 @@
                       "unit": "px",
                       "size": 1.2
                     },
-                    "typography_menu_text_transform": "uppercase"
+                    "typography_menu_text_transform": "uppercase",
+                    "typography_typography": "custom",
+                    "typography_menu_typography": "custom"
                   }
                 }
               ]

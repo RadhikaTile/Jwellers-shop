@@ -303,7 +303,8 @@
                   "unit": "px",
                   "size": 2
                 },
-                "align": "center"
+                "align": "center",
+                "typography_typography": "custom"
               }
             },
             {
@@ -329,7 +330,8 @@
                   "bottom": "12",
                   "left": "0",
                   "isLinked": false
-                }
+                },
+                "typography_typography": "custom"
               }
             },
             {
@@ -357,7 +359,8 @@
                   "bottom": "24",
                   "left": "0",
                   "isLinked": false
-                }
+                },
+                "typography_typography": "custom"
               }
             },
             {
@@ -470,7 +473,8 @@
                         "typography_font_size": {
                           "unit": "px",
                           "size": 22
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -489,7 +493,8 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -579,7 +584,8 @@
                         "typography_font_size": {
                           "unit": "px",
                           "size": 18
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -692,7 +698,8 @@
                         "typography_font_size": {
                           "unit": "px",
                           "size": 18
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -805,7 +812,8 @@
                         "typography_font_size": {
                           "unit": "px",
                           "size": 18
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -997,7 +1005,8 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     }
                   ]
@@ -1040,7 +1049,8 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     }
                   ]

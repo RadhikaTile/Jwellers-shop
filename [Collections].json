@@ -103,7 +103,8 @@
                           "unit": "px",
                           "size": 2.2
                         },
-                        "css_classes": "cl-hero-subhead"
+                        "css_classes": "cl-hero-subhead",
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -128,7 +129,8 @@
                           "bottom": "16",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -155,7 +157,8 @@
                           "bottom": "24",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -235,7 +238,9 @@
                                   "bottom": "14",
                                   "left": "28",
                                   "isLinked": false
-                                }
+                                },
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]
@@ -307,7 +312,9 @@
                                   "left": "1",
                                   "isLinked": true
                                 },
-                                "border_color": "rgba(255,255,255,0.3)"
+                                "border_color": "rgba(255,255,255,0.3)",
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]
@@ -345,8 +352,11 @@
                       "widgetType": "image",
                       "settings": {
                         "image": {
-                          "url": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85",
-                          "id": ""
+                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
+                          "id": 145,
+                          "size": "",
+                          "alt": "",
+                          "source": "library"
                         },
                         "caption": "",
                         "alt_text": "Bridal Kundan Edit",
@@ -437,7 +447,8 @@
                 "letter_spacing": {
                   "unit": "px",
                   "size": 1.5
-                }
+                },
+                "typography_typography": "custom"
               }
             },
             {
@@ -462,7 +473,8 @@
                   "bottom": "24",
                   "left": "0",
                   "isLinked": false
-                }
+                },
+                "typography_typography": "custom"
               }
             },
             {
@@ -471,7 +483,7 @@
               "isInner": false,
               "widgetType": "text-editor",
               "settings": {
-                "editor": "<div class=\"cl-pills-row\"><button class=\"cl-pill active\"><img src=\"https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=140&q=80\"><span>All Heirlooms</span></button><button class=\"cl-pill\"><img src=\"https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=140&q=80\"><span>Sawwaisa Kundan</span></button><button class=\"cl-pill\"><img src=\"https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=140&q=80\"><span>Meera Meenakari</span></button><button class=\"cl-pill\"><img src=\"https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=140&q=80\"><span>18K Anti-Tarnish</span></button><button class=\"cl-pill\"><img src=\"https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=140&q=80\"><span>Basra Pearls</span></button></div>",
+                "editor": "<div class=\"cl-pills-row\"><button class=\"cl-pill active\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/aura-artisan-heirlooms.jpg\"><span>All Heirlooms</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\"><span>Sawwaisa Kundan</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\"><span>Meera Meenakari</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg\"><span>18K Anti-Tarnish</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/nazaakat-basra-pearls.jpg\"><span>Basra Pearls</span></button></div>",
                 "css_classes": "cl-universe-pills-widget"
               }
             }
@@ -593,7 +605,8 @@
                         "typography_font_size": {
                           "unit": "px",
                           "size": 20
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -694,7 +707,8 @@
                           "bottom": "10",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -815,8 +829,11 @@
                               "widgetType": "image",
                               "settings": {
                                 "image": {
-                                  "url": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=600&q=80",
-                                  "id": ""
+                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
+                                  "id": 145,
+                                  "size": "",
+                                  "alt": "",
+                                  "source": "library"
                                 },
                                 "caption": "",
                                 "alt_text": "Pachi Kundan Choker"
@@ -836,7 +853,8 @@
                                 "typography_font_size": {
                                   "unit": "px",
                                   "size": 17
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -855,7 +873,8 @@
                                 "typography_line_height": {
                                   "unit": "em",
                                   "size": 1.6
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -893,7 +912,9 @@
                                   "bottom": "14",
                                   "left": "28",
                                   "isLinked": false
-                                }
+                                },
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]
@@ -928,8 +949,11 @@
                               "widgetType": "image",
                               "settings": {
                                 "image": {
-                                  "url": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=600&q=80",
-                                  "id": ""
+                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg",
+                                  "id": 146,
+                                  "size": "",
+                                  "alt": "",
+                                  "source": "library"
                                 },
                                 "caption": "",
                                 "alt_text": "Meera Meenakari Kadas"
@@ -949,7 +973,8 @@
                                 "typography_font_size": {
                                   "unit": "px",
                                   "size": 17
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -968,7 +993,8 @@
                                 "typography_line_height": {
                                   "unit": "em",
                                   "size": 1.6
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -1006,7 +1032,9 @@
                                   "bottom": "14",
                                   "left": "28",
                                   "isLinked": false
-                                }
+                                },
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]
@@ -1041,8 +1069,11 @@
                               "widgetType": "image",
                               "settings": {
                                 "image": {
-                                  "url": "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=600&q=80",
-                                  "id": ""
+                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg",
+                                  "id": 147,
+                                  "size": "",
+                                  "alt": "",
+                                  "source": "library"
                                 },
                                 "caption": "",
                                 "alt_text": "18K Clover Necklace"
@@ -1062,7 +1093,8 @@
                                 "typography_font_size": {
                                   "unit": "px",
                                   "size": 17
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -1081,7 +1113,8 @@
                                 "typography_line_height": {
                                   "unit": "em",
                                   "size": 1.6
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -1119,7 +1152,9 @@
                                   "bottom": "14",
                                   "left": "28",
                                   "isLinked": false
-                                }
+                                },
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]
@@ -1154,8 +1189,11 @@
                               "widgetType": "image",
                               "settings": {
                                 "image": {
-                                  "url": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80",
-                                  "id": ""
+                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg",
+                                  "id": 149,
+                                  "size": "",
+                                  "alt": "",
+                                  "source": "library"
                                 },
                                 "caption": "",
                                 "alt_text": "24K Gold Chain"
@@ -1175,7 +1213,8 @@
                                 "typography_font_size": {
                                   "unit": "px",
                                   "size": 17
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -1194,7 +1233,8 @@
                                 "typography_line_height": {
                                   "unit": "em",
                                   "size": 1.6
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -1232,7 +1272,9 @@
                                   "bottom": "14",
                                   "left": "28",
                                   "isLinked": false
-                                }
+                                },
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]
@@ -1267,8 +1309,11 @@
                               "widgetType": "image",
                               "settings": {
                                 "image": {
-                                  "url": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=600&q=80",
-                                  "id": ""
+                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/nazaakat-basra-pearls.jpg",
+                                  "id": 148,
+                                  "size": "",
+                                  "alt": "",
+                                  "source": "library"
                                 },
                                 "caption": "",
                                 "alt_text": "Basra Pearl Rani Haar"
@@ -1288,7 +1333,8 @@
                                 "typography_font_size": {
                                   "unit": "px",
                                   "size": 17
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -1307,7 +1353,8 @@
                                 "typography_line_height": {
                                   "unit": "em",
                                   "size": 1.6
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -1345,7 +1392,9 @@
                                   "bottom": "14",
                                   "left": "28",
                                   "isLinked": false
-                                }
+                                },
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]
@@ -1380,8 +1429,11 @@
                               "widgetType": "image",
                               "settings": {
                                 "image": {
-                                  "url": "https://images.unsplash.com/photo-1576053139778-7e32f2ae3cfd?auto=format&fit=crop&w=600&q=80",
-                                  "id": ""
+                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/feeling-chhail-silver.jpg",
+                                  "id": 150,
+                                  "size": "",
+                                  "alt": "",
+                                  "source": "library"
                                 },
                                 "caption": "",
                                 "alt_text": "Navratna Choker"
@@ -1401,7 +1453,8 @@
                                 "typography_font_size": {
                                   "unit": "px",
                                   "size": 17
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -1420,7 +1473,8 @@
                                 "typography_line_height": {
                                   "unit": "em",
                                   "size": 1.6
-                                }
+                                },
+                                "typography_typography": "custom"
                               }
                             },
                             {
@@ -1458,7 +1512,9 @@
                                   "bottom": "14",
                                   "left": "28",
                                   "isLinked": false
-                                }
+                                },
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]

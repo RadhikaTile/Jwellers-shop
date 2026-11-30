@@ -89,8 +89,11 @@
                       "widgetType": "image",
                       "settings": {
                         "image": {
-                          "url": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85",
-                          "id": ""
+                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
+                          "id": 145,
+                          "size": "",
+                          "alt": "",
+                          "source": "library"
                         },
                         "caption": "",
                         "alt_text": "Main Product View",
@@ -161,8 +164,11 @@
                               "widgetType": "image",
                               "settings": {
                                 "image": {
-                                  "url": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=300&q=80",
-                                  "id": ""
+                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
+                                  "id": 145,
+                                  "size": "",
+                                  "alt": "",
+                                  "source": "library"
                                 },
                                 "caption": "",
                                 "alt_text": "Thumb 1"
@@ -199,8 +205,11 @@
                               "widgetType": "image",
                               "settings": {
                                 "image": {
-                                  "url": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=300&q=80",
-                                  "id": ""
+                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg",
+                                  "id": 146,
+                                  "size": "",
+                                  "alt": "",
+                                  "source": "library"
                                 },
                                 "caption": "",
                                 "alt_text": "Thumb 2"
@@ -237,8 +246,11 @@
                               "widgetType": "image",
                               "settings": {
                                 "image": {
-                                  "url": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=300&q=80",
-                                  "id": ""
+                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg",
+                                  "id": 149,
+                                  "size": "",
+                                  "alt": "",
+                                  "source": "library"
                                 },
                                 "caption": "",
                                 "alt_text": "Thumb 3"
@@ -290,7 +302,8 @@
                         "letter_spacing": {
                           "unit": "px",
                           "size": 1.5
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -315,7 +328,8 @@
                           "bottom": "14",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -334,7 +348,8 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -361,7 +376,8 @@
                           "bottom": "24",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "typography_typography": "custom"
                       }
                     },
                     {
@@ -441,7 +457,9 @@
                                   "bottom": "14",
                                   "left": "28",
                                   "isLinked": false
-                                }
+                                },
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]
@@ -503,7 +521,9 @@
                                   "bottom": "14",
                                   "left": "28",
                                   "isLinked": false
-                                }
+                                },
+                                "typography_typography": "custom",
+                                "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]

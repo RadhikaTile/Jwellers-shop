@@ -57,7 +57,8 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                }
+                },
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -79,7 +80,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -132,7 +134,8 @@
                           "bottom": "0",
                           "left": "0",
                           "isLinked": false
-                        }
+                        },
+                        "content_width": "full"
                       },
                       "elements": [
                         {
@@ -154,7 +157,8 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1
+                            "flex_shrink": 1,
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -195,7 +199,8 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1
+                            "flex_shrink": 1,
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -236,7 +241,8 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1
+                            "flex_shrink": 1,
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -281,7 +287,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -336,9 +343,8 @@
                       "id": "0d75f288",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "text-editor",
+                      "widgetType": "html",
                       "settings": {
-                        "editor": "<div class=\"cl-product-price-box\"><span class=\"cl-curr-price\">₹4,950</span> <span class=\"cl-old-price\">₹6,800</span> <span class=\"cl-discount-tag\">27% OFF</span></div>",
                         "text_color": "#6b645c",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
@@ -349,7 +355,8 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "typography_typography": "custom"
+                        "typography_typography": "custom",
+                        "html": "<div class=\"cl-product-price-box\"><span class=\"cl-curr-price\">₹4,950</span> <span class=\"cl-old-price\">₹6,800</span> <span class=\"cl-discount-tag\">27% OFF</span></div>"
                       }
                     },
                     {
@@ -397,7 +404,8 @@
                         "width": {
                           "unit": "%",
                           "size": 100
-                        }
+                        },
+                        "content_width": "full"
                       },
                       "elements": [
                         {
@@ -419,7 +427,8 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1
+                            "flex_shrink": 1,
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -483,7 +492,8 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1
+                            "flex_shrink": 1,
+                            "content_width": "full"
                           },
                           "elements": [
                             {

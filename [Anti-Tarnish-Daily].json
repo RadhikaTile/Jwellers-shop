@@ -190,7 +190,8 @@
                   "unit": "%",
                   "size": 100
                 },
-                "align_items": "center"
+                "align_items": "center",
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -212,7 +213,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -326,7 +328,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -446,7 +449,8 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                }
+                },
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -469,7 +473,8 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-product-card"
+                    "css_classes": "cl-product-card",
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -511,9 +516,8 @@
                       "id": "c34667ef",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "text-editor",
+                      "widgetType": "html",
                       "settings": {
-                        "editor": "<div class=\"cl-product-price\"><strong>₹1,150</strong></div>",
                         "text_color": "#6b645c",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
@@ -524,7 +528,8 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "typography_typography": "custom"
+                        "typography_typography": "custom",
+                        "html": "<div class=\"cl-product-price\"><strong>₹1,150</strong></div>"
                       }
                     },
                     {
@@ -589,7 +594,8 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-product-card"
+                    "css_classes": "cl-product-card",
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -631,9 +637,8 @@
                       "id": "671b170d",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "text-editor",
+                      "widgetType": "html",
                       "settings": {
-                        "editor": "<div class=\"cl-product-price\"><strong>₹850</strong></div>",
                         "text_color": "#6b645c",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
@@ -644,7 +649,8 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "typography_typography": "custom"
+                        "typography_typography": "custom",
+                        "html": "<div class=\"cl-product-price\"><strong>₹850</strong></div>"
                       }
                     },
                     {
@@ -709,7 +715,8 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-product-card"
+                    "css_classes": "cl-product-card",
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -751,9 +758,8 @@
                       "id": "8126ecbf",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "text-editor",
+                      "widgetType": "html",
                       "settings": {
-                        "editor": "<div class=\"cl-product-price\"><strong>₹799</strong></div>",
                         "text_color": "#6b645c",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
@@ -764,7 +770,8 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "typography_typography": "custom"
+                        "typography_typography": "custom",
+                        "html": "<div class=\"cl-product-price\"><strong>₹799</strong></div>"
                       }
                     },
                     {
@@ -829,7 +836,8 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-product-card"
+                    "css_classes": "cl-product-card",
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -871,9 +879,8 @@
                       "id": "65e1df94",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "text-editor",
+                      "widgetType": "html",
                       "settings": {
-                        "editor": "<div class=\"cl-product-price\"><strong>₹1,299</strong></div>",
                         "text_color": "#6b645c",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
@@ -884,7 +891,8 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "typography_typography": "custom"
+                        "typography_typography": "custom",
+                        "html": "<div class=\"cl-product-price\"><strong>₹1,299</strong></div>"
                       }
                     },
                     {

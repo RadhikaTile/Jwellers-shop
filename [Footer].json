@@ -67,7 +67,8 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                }
+                },
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -89,7 +90,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -131,7 +133,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -173,7 +176,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -215,7 +219,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -367,10 +372,10 @@
               "id": "71f5f73f",
               "elType": "widget",
               "isInner": false,
-              "widgetType": "text-editor",
+              "widgetType": "html",
               "settings": {
-                "editor": "<form class=\"cl-newsletter-form\"><input type=\"email\" placeholder=\"Enter your email address for private access...\" required><button type=\"submit\" class=\"cl-btn-gold\">Join The Circle</button></form>",
-                "css_classes": "cl-newsletter-widget"
+                "css_classes": "cl-newsletter-widget",
+                "html": "<form class=\"cl-newsletter-form\"><input type=\"email\" placeholder=\"Enter your email address for private access...\" required><button type=\"submit\" class=\"cl-btn-gold\">Join The Circle</button></form>"
               }
             }
           ]
@@ -434,7 +439,8 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                }
+                },
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -456,7 +462,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -567,7 +574,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -681,7 +689,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -795,7 +804,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -964,7 +974,8 @@
                   "unit": "%",
                   "size": 100
                 },
-                "align_items": "center"
+                "align_items": "center",
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -986,7 +997,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -1030,16 +1042,16 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
                       "id": "62299cc6",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "text-editor",
+                      "widgetType": "html",
                       "settings": {
-                        "editor": "<div class=\"cl-payment-badges\"><span>UPI &amp; Netbanking</span><span>Visa</span><span>MasterCard</span><span>American Express</span><span>Cash on Delivery</span></div>",
                         "text_color": "#ffffff",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
@@ -1050,7 +1062,8 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "typography_typography": "custom"
+                        "typography_typography": "custom",
+                        "html": "<div class=\"cl-payment-badges\"><span>UPI &amp; Netbanking</span><span>Visa</span><span>MasterCard</span><span>American Express</span><span>Cash on Delivery</span></div>"
                       }
                     }
                   ]

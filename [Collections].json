@@ -59,7 +59,8 @@
                   "unit": "%",
                   "size": 100
                 },
-                "align_items": "center"
+                "align_items": "center",
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -81,7 +82,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -178,7 +180,8 @@
                         "width": {
                           "unit": "%",
                           "size": 100
-                        }
+                        },
+                        "content_width": "full"
                       },
                       "elements": [
                         {
@@ -200,7 +203,8 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1
+                            "flex_shrink": 1,
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -264,7 +268,8 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1
+                            "flex_shrink": 1,
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -342,7 +347,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -481,10 +487,10 @@
               "id": "c6a2ed1c",
               "elType": "widget",
               "isInner": false,
-              "widgetType": "text-editor",
+              "widgetType": "html",
               "settings": {
-                "editor": "<div class=\"cl-pills-row\"><button class=\"cl-pill active\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/aura-artisan-heirlooms.jpg\"><span>All Heirlooms</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\"><span>Sawwaisa Kundan</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\"><span>Meera Meenakari</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg\"><span>18K Anti-Tarnish</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/nazaakat-basra-pearls.jpg\"><span>Basra Pearls</span></button></div>",
-                "css_classes": "cl-universe-pills-widget"
+                "css_classes": "cl-universe-pills-widget",
+                "html": "<div class=\"cl-pills-row\"><button class=\"cl-pill active\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/aura-artisan-heirlooms.jpg\"><span>All Heirlooms</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\"><span>Sawwaisa Kundan</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\"><span>Meera Meenakari</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg\"><span>18K Anti-Tarnish</span></button><button class=\"cl-pill\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/nazaakat-basra-pearls.jpg\"><span>Basra Pearls</span></button></div>"
               }
             }
           ]
@@ -548,7 +554,8 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                }
+                },
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -588,7 +595,8 @@
                       "bottom": "8",
                       "left": "8",
                       "isLinked": true
-                    }
+                    },
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -776,7 +784,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -796,7 +805,8 @@
                         "width": {
                           "unit": "%",
                           "size": 100
-                        }
+                        },
+                        "content_width": "full"
                       },
                       "elements": [
                         {
@@ -819,7 +829,8 @@
                               "size": 100
                             },
                             "flex_shrink": 1,
-                            "css_classes": "cl-product-card"
+                            "css_classes": "cl-product-card",
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -861,9 +872,8 @@
                               "id": "3ddcb14e",
                               "elType": "widget",
                               "isInner": false,
-                              "widgetType": "text-editor",
+                              "widgetType": "html",
                               "settings": {
-                                "editor": "<div class=\"cl-product-price\"><strong>₹4,950</strong> <span class=\"cl-price-old\">₹6,800</span></div>",
                                 "text_color": "#6b645c",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_size": {
@@ -874,7 +884,8 @@
                                   "unit": "em",
                                   "size": 1.6
                                 },
-                                "typography_typography": "custom"
+                                "typography_typography": "custom",
+                                "html": "<div class=\"cl-product-price\"><strong>₹4,950</strong> <span class=\"cl-price-old\">₹6,800</span></div>"
                               }
                             },
                             {
@@ -939,7 +950,8 @@
                               "size": 100
                             },
                             "flex_shrink": 1,
-                            "css_classes": "cl-product-card"
+                            "css_classes": "cl-product-card",
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -981,9 +993,8 @@
                               "id": "53ee723c",
                               "elType": "widget",
                               "isInner": false,
-                              "widgetType": "text-editor",
+                              "widgetType": "html",
                               "settings": {
-                                "editor": "<div class=\"cl-product-price\"><strong>₹1,850</strong> <span class=\"cl-price-old\">₹2,400</span></div>",
                                 "text_color": "#6b645c",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_size": {
@@ -994,7 +1005,8 @@
                                   "unit": "em",
                                   "size": 1.6
                                 },
-                                "typography_typography": "custom"
+                                "typography_typography": "custom",
+                                "html": "<div class=\"cl-product-price\"><strong>₹1,850</strong> <span class=\"cl-price-old\">₹2,400</span></div>"
                               }
                             },
                             {
@@ -1059,7 +1071,8 @@
                               "size": 100
                             },
                             "flex_shrink": 1,
-                            "css_classes": "cl-product-card"
+                            "css_classes": "cl-product-card",
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -1101,9 +1114,8 @@
                               "id": "ba699276",
                               "elType": "widget",
                               "isInner": false,
-                              "widgetType": "text-editor",
+                              "widgetType": "html",
                               "settings": {
-                                "editor": "<div class=\"cl-product-price\"><strong>₹1,150</strong> <span class=\"cl-price-old\">₹1,699</span></div>",
                                 "text_color": "#6b645c",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_size": {
@@ -1114,7 +1126,8 @@
                                   "unit": "em",
                                   "size": 1.6
                                 },
-                                "typography_typography": "custom"
+                                "typography_typography": "custom",
+                                "html": "<div class=\"cl-product-price\"><strong>₹1,150</strong> <span class=\"cl-price-old\">₹1,699</span></div>"
                               }
                             },
                             {
@@ -1179,7 +1192,8 @@
                               "size": 100
                             },
                             "flex_shrink": 1,
-                            "css_classes": "cl-product-card"
+                            "css_classes": "cl-product-card",
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -1221,9 +1235,8 @@
                               "id": "ee8e8077",
                               "elType": "widget",
                               "isInner": false,
-                              "widgetType": "text-editor",
+                              "widgetType": "html",
                               "settings": {
-                                "editor": "<div class=\"cl-product-price\"><strong>₹500</strong> <span class=\"cl-badge-pure\">24K PURE</span></div>",
                                 "text_color": "#6b645c",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_size": {
@@ -1234,7 +1247,8 @@
                                   "unit": "em",
                                   "size": 1.6
                                 },
-                                "typography_typography": "custom"
+                                "typography_typography": "custom",
+                                "html": "<div class=\"cl-product-price\"><strong>₹500</strong> <span class=\"cl-badge-pure\">24K PURE</span></div>"
                               }
                             },
                             {
@@ -1299,7 +1313,8 @@
                               "size": 100
                             },
                             "flex_shrink": 1,
-                            "css_classes": "cl-product-card"
+                            "css_classes": "cl-product-card",
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -1341,9 +1356,8 @@
                               "id": "f082d967",
                               "elType": "widget",
                               "isInner": false,
-                              "widgetType": "text-editor",
+                              "widgetType": "html",
                               "settings": {
-                                "editor": "<div class=\"cl-product-price\"><strong>₹6,400</strong> <span class=\"cl-price-old\">₹8,900</span></div>",
                                 "text_color": "#6b645c",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_size": {
@@ -1354,7 +1368,8 @@
                                   "unit": "em",
                                   "size": 1.6
                                 },
-                                "typography_typography": "custom"
+                                "typography_typography": "custom",
+                                "html": "<div class=\"cl-product-price\"><strong>₹6,400</strong> <span class=\"cl-price-old\">₹8,900</span></div>"
                               }
                             },
                             {
@@ -1419,7 +1434,8 @@
                               "size": 100
                             },
                             "flex_shrink": 1,
-                            "css_classes": "cl-product-card"
+                            "css_classes": "cl-product-card",
+                            "content_width": "full"
                           },
                           "elements": [
                             {
@@ -1461,9 +1477,8 @@
                               "id": "6358ee86",
                               "elType": "widget",
                               "isInner": false,
-                              "widgetType": "text-editor",
+                              "widgetType": "html",
                               "settings": {
-                                "editor": "<div class=\"cl-product-price\"><strong>₹5,850</strong> <span class=\"cl-badge-live\">LIVE METAL</span></div>",
                                 "text_color": "#6b645c",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_size": {
@@ -1474,7 +1489,8 @@
                                   "unit": "em",
                                   "size": 1.6
                                 },
-                                "typography_typography": "custom"
+                                "typography_typography": "custom",
+                                "html": "<div class=\"cl-product-price\"><strong>₹5,850</strong> <span class=\"cl-badge-live\">LIVE METAL</span></div>"
                               }
                             },
                             {

@@ -189,7 +189,8 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                }
+                },
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -211,7 +212,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -439,7 +441,8 @@
                       "left": "1",
                       "isLinked": true
                     },
-                    "border_color": "rgba(197, 168, 128, 0.25)"
+                    "border_color": "rgba(197, 168, 128, 0.25)",
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -472,10 +475,10 @@
                       "id": "fc0707a7",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "text-editor",
+                      "widgetType": "html",
                       "settings": {
-                        "editor": "<form class=\"cl-contact-form\"><div class=\"cl-form-group\"><label>Full Name *</label><input type=\"text\" placeholder=\"e.g. Radhika Sharma\" required></div><div class=\"cl-form-group\"><label>Contact Mobile *</label><input type=\"tel\" placeholder=\"+91 98200 00000\" required></div><div class=\"cl-form-group\"><label>Preferred Salon *</label><select><option>Jaipur Flagship Atelier</option><option>Mumbai Private Studio</option><option>Virtual Video Consultation</option></select></div><div class=\"cl-form-group\"><label>Jewellery Interest</label><select><option>Bridal Kundan & Polki Suites</option><option>Meera Meenakari Bangles</option><option>Everyday 18K Anti-Tarnish</option><option>Custom Heritage Sizing</option></select></div><div class=\"cl-form-group\"><label>Special Requests</label><textarea rows=\"3\" placeholder=\"Tell us about your wedding date, required wrist size, or custom design aspirations...\"></textarea></div><button type=\"submit\" class=\"cl-btn-gold\" style=\"width:100%; padding:14px; margin-top:10px;\">Confirm Private Appointment</button></form>",
-                        "css_classes": "cl-contact-form-widget"
+                        "css_classes": "cl-contact-form-widget",
+                        "html": "<form class=\"cl-contact-form\"><div class=\"cl-form-group\"><label>Full Name *</label><input type=\"text\" placeholder=\"e.g. Radhika Sharma\" required></div><div class=\"cl-form-group\"><label>Contact Mobile *</label><input type=\"tel\" placeholder=\"+91 98200 00000\" required></div><div class=\"cl-form-group\"><label>Preferred Salon *</label><select><option>Jaipur Flagship Atelier</option><option>Mumbai Private Studio</option><option>Virtual Video Consultation</option></select></div><div class=\"cl-form-group\"><label>Jewellery Interest</label><select><option>Bridal Kundan & Polki Suites</option><option>Meera Meenakari Bangles</option><option>Everyday 18K Anti-Tarnish</option><option>Custom Heritage Sizing</option></select></div><div class=\"cl-form-group\"><label>Special Requests</label><textarea rows=\"3\" placeholder=\"Tell us about your wedding date, required wrist size, or custom design aspirations...\"></textarea></div><button type=\"submit\" class=\"cl-btn-gold\" style=\"width:100%; padding:14px; margin-top:10px;\">Confirm Private Appointment</button></form>"
                       }
                     }
                   ]

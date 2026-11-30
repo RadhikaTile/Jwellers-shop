@@ -232,10 +232,10 @@
               "id": "27f538f7",
               "elType": "widget",
               "isInner": false,
-              "widgetType": "text-editor",
+              "widgetType": "html",
               "settings": {
-                "editor": "<div class=\"cl-sizing-table-wrap\"><table class=\"cl-sizing-table\"><thead><tr><th>Indian Size</th><th>Inner Diameter (Inches)</th><th>Inner Diameter (mm)</th><th>Wrist Circumference</th><th>Recommended Fit</th></tr></thead><tbody><tr><td><strong>2.2</strong></td><td>2.125\"</td><td>54.0 mm</td><td>16.9 cm</td><td>Petite / Sleek Fit</td></tr><tr><td><strong>2.4</strong></td><td>2.250\"</td><td>57.2 mm</td><td>17.9 cm</td><td>Standard Small Fit</td></tr><tr><td><strong>2.6</strong></td><td>2.375\"</td><td>60.3 mm</td><td>18.9 cm</td><td>Most Popular Medium</td></tr><tr><td><strong>2.8</strong></td><td>2.500\"</td><td>63.5 mm</td><td>19.9 cm</td><td>Comfortable Regular</td></tr><tr><td><strong>2.10</strong></td><td>2.625\"</td><td>66.7 mm</td><td>20.9 cm</td><td>Relaxed Large Fit</td></tr></tbody></table></div>",
-                "css_classes": "cl-table-widget"
+                "css_classes": "cl-table-widget",
+                "html": "<div class=\"cl-sizing-table-wrap\"><table class=\"cl-sizing-table\"><thead><tr><th>Indian Size</th><th>Inner Diameter (Inches)</th><th>Inner Diameter (mm)</th><th>Wrist Circumference</th><th>Recommended Fit</th></tr></thead><tbody><tr><td><strong>2.2</strong></td><td>2.125\"</td><td>54.0 mm</td><td>16.9 cm</td><td>Petite / Sleek Fit</td></tr><tr><td><strong>2.4</strong></td><td>2.250\"</td><td>57.2 mm</td><td>17.9 cm</td><td>Standard Small Fit</td></tr><tr><td><strong>2.6</strong></td><td>2.375\"</td><td>60.3 mm</td><td>18.9 cm</td><td>Most Popular Medium</td></tr><tr><td><strong>2.8</strong></td><td>2.500\"</td><td>63.5 mm</td><td>19.9 cm</td><td>Comfortable Regular</td></tr><tr><td><strong>2.10</strong></td><td>2.625\"</td><td>66.7 mm</td><td>20.9 cm</td><td>Relaxed Large Fit</td></tr></tbody></table></div>"
               }
             }
           ]
@@ -300,7 +300,8 @@
                   "unit": "%",
                   "size": 100
                 },
-                "align_items": "center"
+                "align_items": "center",
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -322,7 +323,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -476,7 +478,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {

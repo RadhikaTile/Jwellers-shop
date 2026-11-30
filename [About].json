@@ -190,7 +190,8 @@
                   "unit": "%",
                   "size": 100
                 },
-                "align_items": "center"
+                "align_items": "center",
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -212,7 +213,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -350,7 +352,8 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1
+                    "flex_shrink": 1,
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -470,7 +473,8 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                }
+                },
+                "content_width": "full"
               },
               "elements": [
                 {
@@ -493,7 +497,8 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-value-box"
+                    "css_classes": "cl-value-box",
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -536,7 +541,8 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-value-box"
+                    "css_classes": "cl-value-box",
+                    "content_width": "full"
                   },
                   "elements": [
                     {
@@ -579,7 +585,8 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-value-box"
+                    "css_classes": "cl-value-box",
+                    "content_width": "full"
                   },
                   "elements": [
                     {

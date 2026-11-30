@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "d60f0415",
+      "id": "158f5d86",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -12,28 +12,28 @@
         "align_items": "center",
         "padding": {
           "unit": "px",
-          "top": "35",
+          "top": "28",
           "right": "20",
-          "bottom": "35",
+          "bottom": "28",
           "left": "20",
           "isLinked": false
         },
         "background_background": "classic",
-        "background_color": "#171717",
+        "background_color": "#111614",
         "border_border": "solid",
         "border_width": {
           "unit": "px",
-          "top": "0",
+          "top": "1",
           "right": "0",
           "bottom": "1",
           "left": "0",
           "isLinked": false
         },
-        "border_color": "rgba(255,255,255,0.08)"
+        "border_color": "rgba(197, 168, 128, 0.35)"
       },
       "elements": [
         {
-          "id": "8d960146",
+          "id": "74307b90",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -51,11 +51,12 @@
           },
           "elements": [
             {
-              "id": "694476de",
+              "id": "415da190",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "container_type": "flex",
+                "content_width": "full",
                 "flex_direction": "row",
                 "flex_direction_tablet": "column",
                 "flex_direction_mobile": "column",
@@ -67,16 +68,16 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                },
-                "content_width": "full"
+                }
               },
               "elements": [
                 {
-                  "id": "dd3b79a4",
+                  "id": "8bd973d9",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -90,36 +91,27 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "ffe2eef5",
+                      "id": "f4aaeb9b",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "icon-box",
+                      "widgetType": "html",
                       "settings": {
-                        "selected_icon": {
-                          "value": "ri-medal-line",
-                          "library": "remix"
-                        },
-                        "title_text": "100% Certified Karigari",
-                        "description_text": "BIS Hallmarked & 18K Aerospace PVD Gold",
-                        "position": "left",
-                        "primary_color": "#c5a880",
-                        "title_color": "#23201e",
-                        "description_color": "#6b645c"
+                        "html": "<div class=\"cl-fp-item\"><div class=\"cl-fp-icon\"><i class=\"ri-medal-line\"></i></div><div class=\"cl-fp-text\"><strong>100% Certified Karigari</strong><span>BIS Hallmarked &amp; 18K Aerospace PVD Gold</span></div></div>"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "ab64a985",
+                  "id": "27a411f6",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -133,36 +125,27 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "c11d1b38",
+                      "id": "c6fdd326",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "icon-box",
+                      "widgetType": "html",
                       "settings": {
-                        "selected_icon": {
-                          "value": "ri-fire-line",
-                          "library": "remix"
-                        },
-                        "title_text": "Jaipur Enameling Legacy",
-                        "description_text": "800°C Kiln-fired Meenakari & uncut Polki",
-                        "position": "left",
-                        "primary_color": "#c5a880",
-                        "title_color": "#23201e",
-                        "description_color": "#6b645c"
+                        "html": "<div class=\"cl-fp-item\"><div class=\"cl-fp-icon\"><i class=\"ri-fire-line\"></i></div><div class=\"cl-fp-text\"><strong>Jaipur Enameling Legacy</strong><span>800°C Kiln-fired Meenakari &amp; uncut Polki</span></div></div>"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "038738bd",
+                  "id": "b370613e",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -176,36 +159,27 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "2b111900",
+                      "id": "9c0f72e0",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "icon-box",
+                      "widgetType": "html",
                       "settings": {
-                        "selected_icon": {
-                          "value": "ri-shield-check-line",
-                          "library": "remix"
-                        },
-                        "title_text": "Lifetime Color Warranty",
-                        "description_text": "Waterproof & zero skin green discoloration",
-                        "position": "left",
-                        "primary_color": "#c5a880",
-                        "title_color": "#23201e",
-                        "description_color": "#6b645c"
+                        "html": "<div class=\"cl-fp-item\"><div class=\"cl-fp-icon\"><i class=\"ri-shield-check-line\"></i></div><div class=\"cl-fp-text\"><strong>Lifetime Color Warranty</strong><span>Waterproof &amp; zero skin green discoloration</span></div></div>"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "dc56043f",
+                  "id": "31e0793f",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -219,26 +193,16 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "d356cf5a",
+                      "id": "b8dcf118",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "icon-box",
+                      "widgetType": "html",
                       "settings": {
-                        "selected_icon": {
-                          "value": "ri-truck-line",
-                          "library": "remix"
-                        },
-                        "title_text": "White-Glove Insured Delivery",
-                        "description_text": "Tamper-evident luxury unboxing across India",
-                        "position": "left",
-                        "primary_color": "#c5a880",
-                        "title_color": "#23201e",
-                        "description_color": "#6b645c"
+                        "html": "<div class=\"cl-fp-item\"><div class=\"cl-fp-icon\"><i class=\"ri-truck-line\"></i></div><div class=\"cl-fp-text\"><strong>White-Glove Insured Delivery</strong><span>Tamper-evident luxury unboxing across India</span></div></div>"
                       }
                     }
                   ]
@@ -250,7 +214,70 @@
       ]
     },
     {
-      "id": "8c3e4571",
+      "id": "8efebbfa",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "row",
+        "justify_content": "center",
+        "align_items": "center",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "20",
+          "bottom": "45",
+          "left": "20",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#090e0c",
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "rgba(255, 255, 255, 0.08)"
+      },
+      "elements": [
+        {
+          "id": "113097e5",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed",
+            "width": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1360
+            }
+          },
+          "elements": [
+            {
+              "id": "a5e119d9",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "html",
+              "settings": {
+                "html": "\n      <div class=\"cl-fn-wrap\">\n        <span class=\"cl-fn-badge\">PRIVILEGE MEMBERSHIP</span>\n        <h3 class=\"cl-fn-title\">Enter The Maison Circle</h3>\n        <p class=\"cl-fn-desc\">Receive private invitations to limited Jaipur bridal drops, secret salon viewings, and a complimentary ₹500 voucher on your first acquisition.</p>\n        <form class=\"cl-fn-form\" onsubmit=\"event.preventDefault(); alert('Welcome to The Maison Circle!');\">\n          <div class=\"cl-fn-input-group\">\n            <input type=\"email\" placeholder=\"Enter your email address for private access...\" required>\n            <button type=\"submit\" class=\"cl-fn-btn\">JOIN THE CIRCLE</button>\n          </div>\n        </form>\n      </div>\n    "
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92ec7b78",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -263,16 +290,16 @@
           "unit": "px",
           "top": "60",
           "right": "20",
-          "bottom": "60",
+          "bottom": "45",
           "left": "20",
           "isLinked": false
         },
         "background_background": "classic",
-        "background_color": "#0f1513"
+        "background_color": "#090e0c"
       },
       "elements": [
         {
-          "id": "266e88c0",
+          "id": "6ef2631f",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -290,165 +317,33 @@
           },
           "elements": [
             {
-              "id": "0f43fbaf",
-              "elType": "widget",
-              "isInner": false,
-              "widgetType": "heading",
-              "settings": {
-                "title": "Privilege Membership",
-                "header_size": "span",
-                "title_color": "#c5a880",
-                "typography_font_family": "Montserrat",
-                "typography_font_weight": "600",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 12
-                },
-                "typography_letter_spacing": {
-                  "unit": "px",
-                  "size": 2
-                },
-                "align": "center",
-                "typography_typography": "custom"
-              }
-            },
-            {
-              "id": "34c99188",
-              "elType": "widget",
-              "isInner": false,
-              "widgetType": "heading",
-              "settings": {
-                "title": "Enter The Maison Circle",
-                "header_size": "h3",
-                "title_color": "#ffffff",
-                "typography_font_family": "Cormorant Garamond",
-                "typography_font_weight": "600",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 36
-                },
-                "align": "center",
-                "margin": {
-                  "unit": "px",
-                  "top": "8",
-                  "right": "0",
-                  "bottom": "12",
-                  "left": "0",
-                  "isLinked": false
-                },
-                "typography_typography": "custom"
-              }
-            },
-            {
-              "id": "6f1e2436",
-              "elType": "widget",
-              "isInner": false,
-              "widgetType": "text-editor",
-              "settings": {
-                "editor": "Receive private invitations to limited Jaipur bridal drops, secret salon viewings, and a complimentary ₹500 voucher on your first acquisition.",
-                "text_color": "rgba(255,255,255,0.7)",
-                "typography_font_family": "Montserrat",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 15
-                },
-                "typography_line_height": {
-                  "unit": "em",
-                  "size": 1.6
-                },
-                "align": "center",
-                "margin": {
-                  "unit": "px",
-                  "top": "0",
-                  "right": "0",
-                  "bottom": "24",
-                  "left": "0",
-                  "isLinked": false
-                },
-                "typography_typography": "custom"
-              }
-            },
-            {
-              "id": "71f5f73f",
-              "elType": "widget",
-              "isInner": false,
-              "widgetType": "html",
-              "settings": {
-                "css_classes": "cl-newsletter-widget",
-                "html": "<form class=\"cl-newsletter-form\"><input type=\"email\" placeholder=\"Enter your email address for private access...\" required><button type=\"submit\" class=\"cl-btn-gold\">Join The Circle</button></form>"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6a670eae",
-      "elType": "container",
-      "isInner": false,
-      "settings": {
-        "container_type": "flex",
-        "content_width": "full",
-        "flex_direction": "row",
-        "justify_content": "center",
-        "align_items": "center",
-        "padding": {
-          "unit": "px",
-          "top": "70",
-          "right": "20",
-          "bottom": "70",
-          "left": "20",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#0a0e0d"
-      },
-      "elements": [
-        {
-          "id": "e7d21111",
-          "elType": "container",
-          "isInner": true,
-          "settings": {
-            "container_type": "flex",
-            "content_width": "boxed",
-            "width": {
-              "unit": "%",
-              "size": 100
-            },
-            "flex_direction": "column",
-            "boxed_width": {
-              "unit": "px",
-              "size": 1360
-            }
-          },
-          "elements": [
-            {
-              "id": "7496b09a",
+              "id": "e56e5b10",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "container_type": "flex",
+                "content_width": "full",
                 "flex_direction": "row",
                 "flex_direction_tablet": "column",
                 "flex_direction_mobile": "column",
                 "flex_wrap": "wrap",
                 "flex_gap": {
                   "unit": "px",
-                  "size": 25
+                  "size": 30
                 },
                 "width": {
                   "unit": "%",
                   "size": 100
-                },
-                "content_width": "full"
+                }
               },
               "elements": [
                 {
-                  "id": "4e870505",
+                  "id": "7c034445",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -462,105 +357,27 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "f189e4c5",
+                      "id": "69cbdfe6",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "settings": {
-                        "title": "AURA & ARTISAN",
-                        "header_size": "h4",
-                        "title_color": "#e6ca9c",
-                        "typography_font_family": "Cormorant Garamond",
-                        "typography_font_weight": "600",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 22
-                        },
-                        "typography_typography": "custom"
-                      }
-                    },
-                    {
-                      "id": "328e0744",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "text-editor",
-                      "settings": {
-                        "editor": "Haute Joaillerie & modern demi-fine atelier rooted in the royal jeweler traditions of Johari Bazaar, Jaipur and the contemporary minimalism of Mumbai.",
-                        "text_color": "rgba(255,255,255,0.65)",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 15
-                        },
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.6
-                        },
-                        "typography_typography": "custom"
-                      }
-                    },
-                    {
-                      "id": "8c8d1302",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "social-icons",
-                      "settings": {
-                        "social_icon_list": [
-                          {
-                            "social_icon": {
-                              "value": "ri-instagram-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "https://instagram.com"
-                            }
-                          },
-                          {
-                            "social_icon": {
-                              "value": "ri-pinterest-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "https://pinterest.com"
-                            }
-                          },
-                          {
-                            "social_icon": {
-                              "value": "ri-youtube-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "https://youtube.com"
-                            }
-                          },
-                          {
-                            "social_icon": {
-                              "value": "ri-whatsapp-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "https://wa.me/919829012345"
-                            }
-                          }
-                        ],
-                        "icon_color": "custom",
-                        "icon_primary_color": "rgba(255,255,255,0.1)",
-                        "icon_secondary_color": "#c5a880"
+                        "html": "\n          <div class=\"cl-f-col\">\n            <span class=\"cl-f-brand-title\">AURA &amp; ARTISAN</span>\n            <p class=\"cl-f-brand-desc\">Haute Joaillerie &amp; modern demi-fine atelier rooted in the royal jeweler traditions of Johari Bazaar, Jaipur and the contemporary minimalism of Mumbai.</p>\n            <div class=\"cl-f-socials\">\n              <a href=\"https://instagram.com\" target=\"_blank\" aria-label=\"Instagram\"><i class=\"ri-instagram-line\"></i></a>\n              <a href=\"https://pinterest.com\" target=\"_blank\" aria-label=\"Pinterest\"><i class=\"ri-pinterest-line\"></i></a>\n              <a href=\"https://youtube.com\" target=\"_blank\" aria-label=\"YouTube\"><i class=\"ri-youtube-line\"></i></a>\n              <a href=\"https://wa.me/919829012345\" target=\"_blank\" aria-label=\"WhatsApp\"><i class=\"ri-whatsapp-line\"></i></a>\n            </div>\n          </div>\n        "
                       }
                     }
                   ]
                 },
                 {
-                  "id": "840f7f40",
+                  "id": "9d05faf6",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -574,108 +391,27 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "6042936c",
+                      "id": "f4ec17ed",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "settings": {
-                        "title": "High Jewellery & Bridal",
-                        "header_size": "h4",
-                        "title_color": "#ffffff",
-                        "typography_font_family": "Cormorant Garamond",
-                        "typography_font_weight": "600",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 18
-                        },
-                        "typography_typography": "custom"
-                      }
-                    },
-                    {
-                      "id": "9d6b34a7",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "icon-list",
-                      "settings": {
-                        "icon_list": [
-                          {
-                            "text": "Pachi Kundan Chokers",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "collections.html?cat=kundan"
-                            }
-                          },
-                          {
-                            "text": "Jadau & Polki Bridal Sets",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "collections.html?cat=kundan"
-                            }
-                          },
-                          {
-                            "text": "Meera Meenakari Bangles",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "bangles-guide.html"
-                            }
-                          },
-                          {
-                            "text": "Feeling Chhail Tribal Silver",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "collections.html?cat=oxidized"
-                            }
-                          },
-                          {
-                            "text": "Temple Antique Curations",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "collections.html"
-                            }
-                          },
-                          {
-                            "text": "Bespoke Bridal Salon Booking",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "contact.html"
-                            }
-                          }
-                        ],
-                        "icon_color": "#c5a880",
-                        "text_color": "rgba(255,255,255,0.7)"
+                        "html": "\n          <div class=\"cl-f-col\">\n            <h4>HIGH JEWELLERY &amp; BRIDAL</h4>\n            <ul class=\"cl-f-links\">\n              <li><a href=\"collections/?cat=kundan\">Pachi Kundan Chokers</a></li>\n              <li><a href=\"collections/?cat=kundan\">Jadau &amp; Polki Bridal Sets</a></li>\n              <li><a href=\"meenakari-bangles/\">Meera Meenakari Bangles</a></li>\n              <li><a href=\"collections/?cat=oxidized\">Feeling Chhail Tribal Silver</a></li>\n              <li><a href=\"collections/\">Temple Antique Curations</a></li>\n              <li><a href=\"contact-us/\">Bespoke Bridal Salon Booking</a></li>\n            </ul>\n          </div>\n        "
                       }
                     }
                   ]
                 },
                 {
-                  "id": "66d64c3d",
+                  "id": "99e6ed6c",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -689,108 +425,27 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "52351a62",
+                      "id": "e42de4b2",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "settings": {
-                        "title": "Everyday Demi-Fine",
-                        "header_size": "h4",
-                        "title_color": "#ffffff",
-                        "typography_font_family": "Cormorant Garamond",
-                        "typography_font_weight": "600",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 18
-                        },
-                        "typography_typography": "custom"
-                      }
-                    },
-                    {
-                      "id": "769e7c86",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "icon-list",
-                      "settings": {
-                        "icon_list": [
-                          {
-                            "text": "Waterproof Clover Series",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "anti-tarnish.html"
-                            }
-                          },
-                          {
-                            "text": "18K PVD Layering Chains",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "anti-tarnish.html"
-                            }
-                          },
-                          {
-                            "text": "Hypoallergenic Chunky Hoops",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "anti-tarnish.html"
-                            }
-                          },
-                          {
-                            "text": "Stackable Signet Rings",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "anti-tarnish.html"
-                            }
-                          },
-                          {
-                            "text": "Swashaa Men's Luxe Edit",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "collections.html?cat=men"
-                            }
-                          },
-                          {
-                            "text": "PVD Science & Metallurgy",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "about.html"
-                            }
-                          }
-                        ],
-                        "icon_color": "#c5a880",
-                        "text_color": "rgba(255,255,255,0.7)"
+                        "html": "\n          <div class=\"cl-f-col\">\n            <h4>EVERYDAY DEMI-FINE</h4>\n            <ul class=\"cl-f-links\">\n              <li><a href=\"anti-tarnish-daily/\">Waterproof Clover Series</a></li>\n              <li><a href=\"anti-tarnish-daily/\">18K PVD Layering Chains</a></li>\n              <li><a href=\"anti-tarnish-daily/\">Hypoallergenic Chunky Hoops</a></li>\n              <li><a href=\"anti-tarnish-daily/\">Stackable Signet &amp; Dome Rings</a></li>\n              <li><a href=\"collections/?cat=men\">Swashaa Men's Luxe Edit</a></li>\n              <li><a href=\"the-craft/\">PVD Science &amp; Metallurgy</a></li>\n            </ul>\n          </div>\n        "
                       }
                     }
                   ]
                 },
                 {
-                  "id": "e706e516",
+                  "id": "8bae6d8a",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -804,98 +459,16 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "a1e35293",
+                      "id": "9caa5971",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "settings": {
-                        "title": "Maison & Client Care",
-                        "header_size": "h4",
-                        "title_color": "#ffffff",
-                        "typography_font_family": "Cormorant Garamond",
-                        "typography_font_weight": "600",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 18
-                        },
-                        "typography_typography": "custom"
-                      }
-                    },
-                    {
-                      "id": "b85456b3",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "icon-list",
-                      "settings": {
-                        "icon_list": [
-                          {
-                            "text": "About Us & Heritage",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "about.html"
-                            }
-                          },
-                          {
-                            "text": "Privacy Policy",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "privacy-policy.html"
-                            }
-                          },
-                          {
-                            "text": "Terms & Conditions",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "terms-conditions.html"
-                            }
-                          },
-                          {
-                            "text": "Track Insured Shipment",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "collections.html"
-                            }
-                          },
-                          {
-                            "text": "Interactive Sizing Studio",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "bangles-guide.html"
-                            }
-                          },
-                          {
-                            "text": "Concierge & Flagship Salons",
-                            "icon": {
-                              "value": "ri-arrow-right-s-line",
-                              "library": "remix"
-                            },
-                            "link": {
-                              "url": "contact.html"
-                            }
-                          }
-                        ],
-                        "icon_color": "#c5a880",
-                        "text_color": "rgba(255,255,255,0.7)"
+                        "html": "\n          <div class=\"cl-f-col cl-f-contact-box\">\n            <h4>MAISON &amp; CLIENT CARE</h4>\n            <ul class=\"cl-f-links\">\n              <li><a href=\"the-craft/\">About Us &amp; Heritage</a></li>\n              <li><a href=\"privacy-policy/\">Privacy Policy</a></li>\n              <li><a href=\"terms-conditions/\">Terms &amp; Conditions</a></li>\n              <li><a href=\"collections/\">Track Insured Shipment</a></li>\n              <li><a href=\"meenakari-bangles/\">Interactive Sizing Studio</a></li>\n              <li><a href=\"contact-us/\">Contact Us &amp; Salons</a></li>\n            </ul>\n          </div>\n        "
                       }
                     }
                   ]
@@ -907,7 +480,7 @@
       ]
     },
     {
-      "id": "3bedd238",
+      "id": "d8f6b625",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -918,14 +491,14 @@
         "align_items": "center",
         "padding": {
           "unit": "px",
-          "top": "20",
+          "top": "24",
           "right": "20",
-          "bottom": "20",
+          "bottom": "24",
           "left": "20",
           "isLinked": false
         },
         "background_background": "classic",
-        "background_color": "#050807",
+        "background_color": "#090e0c",
         "border_border": "solid",
         "border_width": {
           "unit": "px",
@@ -935,11 +508,11 @@
           "left": "0",
           "isLinked": false
         },
-        "border_color": "rgba(255,255,255,0.08)"
+        "border_color": "rgba(255, 255, 255, 0.06)"
       },
       "elements": [
         {
-          "id": "f900ebe5",
+          "id": "82c0186b",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -957,11 +530,12 @@
           },
           "elements": [
             {
-              "id": "945fb719",
+              "id": "b7406a00",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "container_type": "flex",
+                "content_width": "full",
                 "flex_direction": "row",
                 "flex_direction_tablet": "column",
                 "flex_direction_mobile": "column",
@@ -974,20 +548,20 @@
                   "unit": "%",
                   "size": 100
                 },
-                "align_items": "center",
-                "content_width": "full"
+                "align_items": "center"
               },
               "elements": [
                 {
-                  "id": "2d456fa5",
+                  "id": "1f73c934",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
-                      "size": 60
+                      "size": 56
                     },
                     "width_tablet": {
                       "unit": "%",
@@ -997,42 +571,31 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "a89ba156",
+                      "id": "60714054",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "text-editor",
+                      "widgetType": "html",
                       "settings": {
-                        "editor": "&copy; 2026 AURA & ARTISAN JEWELLERS PVT. LTD. ALL RIGHTS RESERVED &bull; HALLMARKED UNDER BIS REGULATIONS.<br><small><a href=\"about.html\" style=\"color:#aaa;\">About Us</a> &bull; <a href=\"privacy-policy.html\" style=\"color:#aaa;\">Privacy Policy</a> &bull; <a href=\"terms-conditions.html\" style=\"color:#aaa;\">Terms & Conditions</a></small>",
-                        "text_color": "rgba(255,255,255,0.6)",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 12
-                        },
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.6
-                        },
-                        "typography_typography": "custom"
+                        "html": "\n          <div class=\"cl-f-bottom-left\">\n            <p>&copy; 2026 AURA &amp; ARTISAN JEWELLERS PVT. LTD. ALL RIGHTS RESERVED &bull; HALLMARKED UNDER BIS REGULATIONS.</p>\n            <div class=\"cl-f-legal-links\">\n              <a href=\"the-craft/\">About Us</a>\n              <span class=\"sep\">&bull;</span>\n              <a href=\"privacy-policy/\">Privacy Policy</a>\n              <span class=\"sep\">&bull;</span>\n              <a href=\"terms-conditions/\">Terms &amp; Conditions</a>\n              <span class=\"sep\">&bull;</span>\n              <a href=\"contact-us/\">Contact Us</a>\n            </div>\n          </div>\n        "
                       }
                     }
                   ]
                 },
                 {
-                  "id": "c87ef6b6",
+                  "id": "78b7f80a",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
-                      "size": 40
+                      "size": 42
                     },
                     "width_tablet": {
                       "unit": "%",
@@ -1042,28 +605,16 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "62299cc6",
+                      "id": "ea1361db",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "html",
                       "settings": {
-                        "text_color": "#ffffff",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 15
-                        },
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.6
-                        },
-                        "typography_typography": "custom",
-                        "html": "<div class=\"cl-payment-badges\"><span>UPI &amp; Netbanking</span><span>Visa</span><span>MasterCard</span><span>American Express</span><span>Cash on Delivery</span></div>"
+                        "html": "\n          <div class=\"cl-f-payment-badges\">\n            <span><i class=\"ri-bank-card-line\"></i> UPI &amp; Netbanking</span>\n            <span><i class=\"ri-visa-line\"></i> Visa</span>\n            <span><i class=\"ri-mastercard-line\"></i> MasterCard</span>\n            <span>American Express</span>\n            <span><i class=\"ri-currency-line\"></i> Cash on Delivery</span>\n          </div>\n        "
                       }
                     }
                   ]

@@ -336,25 +336,9 @@
                       "id": "99e27adf",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg",
-                          "id": 149,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Anti-Tarnish Chain Craft",
-                        "border_radius": {
-                          "unit": "px",
-                          "top": "10",
-                          "right": "10",
-                          "bottom": "10",
-                          "left": "10",
-                          "isLinked": true
-                        }
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg\" alt=\"Anti-Tarnish Chain Craft\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     }
                   ]
@@ -481,17 +465,9 @@
                       "id": "cc003a3d",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg",
-                          "id": 147,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "18K Clover Necklace"
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg\" alt=\"18K Clover Necklace\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     },
                     {
@@ -602,17 +578,9 @@
                       "id": "89a87c8c",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg",
-                          "id": 149,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Paperclip Chain"
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg\" alt=\"Paperclip Chain\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     },
                     {
@@ -723,17 +691,9 @@
                       "id": "cb135100",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/aura-artisan-heirlooms.jpg",
-                          "id": 151,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Chunky Hoops"
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/aura-artisan-heirlooms.jpg\" alt=\"Chunky Hoops\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     },
                     {
@@ -844,17 +804,9 @@
                       "id": "0b3c7e42",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg",
-                          "id": 146,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Stackable Rings"
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\" alt=\"Stackable Rings\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     },
                     {

@@ -360,25 +360,9 @@
                       "id": "9d9d4037",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
-                          "id": 145,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Artisan Karigar",
-                        "border_radius": {
-                          "unit": "px",
-                          "top": "12",
-                          "right": "12",
-                          "bottom": "12",
-                          "left": "12",
-                          "isLinked": true
-                        }
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\" alt=\"Artisan Karigar\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     }
                   ]

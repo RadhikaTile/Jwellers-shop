@@ -486,25 +486,9 @@
                       "id": "a79e4df8",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg",
-                          "id": 146,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Screw-Lock Kada",
-                        "border_radius": {
-                          "unit": "px",
-                          "top": "12",
-                          "right": "12",
-                          "bottom": "12",
-                          "left": "12",
-                          "isLinked": true
-                        }
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\" alt=\"Screw-Lock Kada\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     }
                   ]

@@ -88,25 +88,9 @@
                       "id": "7b9af61d",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
-                          "id": 145,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Main Product View",
-                        "border_radius": {
-                          "unit": "px",
-                          "top": "10",
-                          "right": "10",
-                          "bottom": "10",
-                          "left": "10",
-                          "isLinked": true
-                        }
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\" alt=\"Main Product View\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     },
                     {
@@ -165,17 +149,9 @@
                               "id": "34c90351",
                               "elType": "widget",
                               "isInner": false,
-                              "widgetType": "image",
+                              "widgetType": "html",
                               "settings": {
-                                "image": {
-                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
-                                  "id": 145,
-                                  "size": "",
-                                  "alt": "",
-                                  "source": "library"
-                                },
-                                "caption": "",
-                                "alt_text": "Thumb 1"
+                                "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\" alt=\"Thumb 1\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                               }
                             }
                           ]
@@ -207,17 +183,9 @@
                               "id": "d86020cd",
                               "elType": "widget",
                               "isInner": false,
-                              "widgetType": "image",
+                              "widgetType": "html",
                               "settings": {
-                                "image": {
-                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg",
-                                  "id": 146,
-                                  "size": "",
-                                  "alt": "",
-                                  "source": "library"
-                                },
-                                "caption": "",
-                                "alt_text": "Thumb 2"
+                                "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\" alt=\"Thumb 2\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                               }
                             }
                           ]
@@ -249,17 +217,9 @@
                               "id": "c6b4c18d",
                               "elType": "widget",
                               "isInner": false,
-                              "widgetType": "image",
+                              "widgetType": "html",
                               "settings": {
-                                "image": {
-                                  "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg",
-                                  "id": 149,
-                                  "size": "",
-                                  "alt": "",
-                                  "source": "library"
-                                },
-                                "caption": "",
-                                "alt_text": "Thumb 3"
+                                "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg\" alt=\"Thumb 3\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                               }
                             }
                           ]

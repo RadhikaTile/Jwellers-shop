@@ -464,3 +464,165 @@ CUSTOM CLASSES REFERENCE:
   display: flex;
   flex-direction: column;
 }
+
+/* 14. GLOBAL WIREFRAME TYPOGRAPHY & IMAGE POLISH */
+.elementor-heading-title, h1.elementor-heading-title, h2.elementor-heading-title, h3.elementor-heading-title, h4.elementor-heading-title {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+}
+.elementor-widget-text-editor, .elementor-widget-button .elementor-button, .elementor-icon-box-description, .elementor-icon-list-text {
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+.elementor-icon-box-title {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+}
+
+.cl-card-img-wrap, .cl-lookbook-img-wrap {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.cl-card-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  border-radius: 10px;
+}
+.cl-lookbook-img {
+  width: 100%;
+  height: 540px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  border-radius: 12px;
+}
+.cl-banner-thumbs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+@media (max-width: 768px) {
+  .cl-banner-thumbs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.cl-banner-thumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(197,168,128,0.25);
+  border-radius: 8px;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+.cl-banner-thumb.active, .cl-banner-thumb:hover {
+  background: rgba(197,168,128,0.18);
+  border-color: #c5a880;
+}
+.cl-banner-thumb img {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+.cl-banner-thumb strong {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  color: #e6ca9c;
+}
+.cl-banner-thumb span {
+  font-size: 11px;
+  color: rgba(255,255,255,0.75);
+}
+
+.cl-prod-media {
+  position: relative;
+}
+.cl-prod-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #0f1513;
+  color: #e6ca9c;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  z-index: 2;
+}
+.cl-prod-tag {
+  font-size: 11px;
+  color: #9a7647;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-top: 12px;
+}
+.cl-discount-pill {
+  background: rgba(6, 95, 70, 0.12);
+  color: #065f46;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-left: 8px;
+}
+.cl-bundle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+.cl-bundle-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid rgba(197,168,128,0.25);
+  border-radius: 8px;
+}
+.cl-bundle-item img {
+  width: 56px;
+  height: 56px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+.cl-bundle-item > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.cl-bundle-item span {
+  font-size: 12px;
+  color: #6b645c;
+}
+.cl-b-price {
+  color: #9a7647;
+  font-size: 16px;
+}
+.cl-bangle-sizes-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+.cl-bangle-sizes-pills span {
+  padding: 8px 14px;
+  border: 1px solid rgba(197,168,128,0.4);
+  border-radius: 6px;
+  font-size: 13px;
+  background: #fff;
+}
+.cl-bangle-sizes-pills span.active {
+  background: #0f1513;
+  color: #e6ca9c;
+  border-color: #0f1513;
+}

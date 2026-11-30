@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "6ea37b6b",
+      "id": "e4468e6d",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -12,9 +12,9 @@
         "align_items": "center",
         "padding": {
           "unit": "px",
-          "top": "80",
+          "top": "70",
           "right": "20",
-          "bottom": "80",
+          "bottom": "50",
           "left": "20",
           "isLinked": false
         },
@@ -24,7 +24,7 @@
       },
       "elements": [
         {
-          "id": "4ed66a8a",
+          "id": "930d6511",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -42,11 +42,12 @@
           },
           "elements": [
             {
-              "id": "91c43ab4",
+              "id": "dc6a7fba",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "container_type": "flex",
+                "content_width": "full",
                 "flex_direction": "row",
                 "flex_direction_tablet": "column",
                 "flex_direction_mobile": "column",
@@ -59,16 +60,16 @@
                   "unit": "%",
                   "size": 100
                 },
-                "align_items": "center",
-                "content_width": "full"
+                "align_items": "center"
               },
               "elements": [
                 {
-                  "id": "7ec7fbcc",
+                  "id": "da231d95",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -82,12 +83,11 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "cf6aec6b",
+                      "id": "c9dabc62",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -95,6 +95,7 @@
                         "title": "<i class=\"ri-crown-line\"></i> Sawwaisa & Jewellery Khazana Inspired",
                         "header_size": "span",
                         "title_color": "#e6ca9c",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_weight": "600",
                         "typography_font_size": {
@@ -103,14 +104,13 @@
                         },
                         "typography_letter_spacing": {
                           "unit": "px",
-                          "size": 2.2
+                          "size": 2
                         },
-                        "css_classes": "cl-hero-subhead",
-                        "typography_typography": "custom"
+                        "css_classes": "cl-hero-subhead"
                       }
                     },
                     {
-                      "id": "3383bd0c",
+                      "id": "46f46fe5",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -118,8 +118,9 @@
                         "title": "Timeless Kundan, Handcrafted Heritage",
                         "header_size": "h1",
                         "title_color": "#ffffff",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
-                        "typography_font_weight": "400",
+                        "typography_font_weight": "500",
                         "typography_font_size": {
                           "unit": "px",
                           "size": 56
@@ -143,22 +144,22 @@
                           "bottom": "18",
                           "left": "0",
                           "isLinked": false
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     },
                     {
-                      "id": "a9f00c6c",
+                      "id": "c3029906",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "Pachi Kundan, uncut Polki, and authentic Meenakari enameled bangles forged by master karigars of Jaipur. Designed for the modern Indian bride who honors tradition.",
                         "text_color": "rgba(255,255,255,0.85)",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
-                          "size": 16
+                          "size": 15
                         },
                         "typography_line_height": {
                           "unit": "em",
@@ -168,28 +169,26 @@
                           "unit": "px",
                           "top": "0",
                           "right": "0",
-                          "bottom": "28",
+                          "bottom": "26",
                           "left": "0",
                           "isLinked": false
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     },
                     {
-                      "id": "1d7593c9",
+                      "id": "c609dc9d",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
                         "container_type": "flex",
+                        "content_width": "full",
                         "flex_direction": "row",
                         "flex_direction_tablet": "column",
                         "flex_direction_mobile": "column",
                         "flex_wrap": "wrap",
                         "flex_gap": {
                           "unit": "px",
-                          "size": 16,
-                          "column": "16",
-                          "row": "16"
+                          "size": 16
                         },
                         "width": {
                           "unit": "%",
@@ -202,20 +201,20 @@
                           "bottom": "36",
                           "left": "0",
                           "isLinked": false
-                        },
-                        "content_width": "full"
+                        }
                       },
                       "elements": [
                         {
-                          "id": "fea70707",
+                          "id": "097997a6",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
                             "container_type": "flex",
+                            "content_width": "full",
                             "flex_direction": "column",
                             "width": {
                               "unit": "%",
-                              "size": 42
+                              "size": 44
                             },
                             "width_tablet": {
                               "unit": "%",
@@ -225,29 +224,29 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1,
-                            "content_width": "full"
+                            "flex_shrink": 1
                           },
                           "elements": [
                             {
-                              "id": "1c014ca7",
+                              "id": "42146c9c",
                               "elType": "widget",
                               "isInner": false,
                               "widgetType": "button",
                               "settings": {
                                 "text": "Explore Bridal Edit",
                                 "link": {
-                                  "url": "collections.html?cat=kundan",
+                                  "url": "collections/?cat=kundan",
                                   "is_external": false,
                                   "nofollow": false
                                 },
                                 "button_text_color": "#0f1513",
                                 "background_color": "#c5a880",
+                                "typography_typography": "custom",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_weight": "600",
                                 "typography_letter_spacing": {
                                   "unit": "px",
-                                  "size": 1.5
+                                  "size": 1.2
                                 },
                                 "border_radius": {
                                   "unit": "px",
@@ -260,31 +259,27 @@
                                 "padding": {
                                   "unit": "px",
                                   "top": "14",
-                                  "right": "28",
+                                  "right": "24",
                                   "bottom": "14",
-                                  "left": "28",
+                                  "left": "24",
                                   "isLinked": false
                                 },
-                                "icon": {
-                                  "value": "ri-sparkling-fill",
-                                  "library": "remix"
-                                },
-                                "typography_typography": "custom",
                                 "css_classes": "cl-btn-nowrap"
                               }
                             }
                           ]
                         },
                         {
-                          "id": "dffdc217",
+                          "id": "a64b150f",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
                             "container_type": "flex",
+                            "content_width": "full",
                             "flex_direction": "column",
                             "width": {
                               "unit": "%",
-                              "size": 54
+                              "size": 52
                             },
                             "width_tablet": {
                               "unit": "%",
@@ -294,29 +289,29 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1,
-                            "content_width": "full"
+                            "flex_shrink": 1
                           },
                           "elements": [
                             {
-                              "id": "44c14947",
+                              "id": "50cba843",
                               "elType": "widget",
                               "isInner": false,
                               "widgetType": "button",
                               "settings": {
                                 "text": "Shop Meenakari Bangles →",
                                 "link": {
-                                  "url": "bangles-guide.html",
+                                  "url": "meenakari-bangles/",
                                   "is_external": false,
                                   "nofollow": false
                                 },
                                 "button_text_color": "#ffffff",
                                 "background_color": "transparent",
+                                "typography_typography": "custom",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_weight": "600",
                                 "typography_letter_spacing": {
                                   "unit": "px",
-                                  "size": 1.5
+                                  "size": 1.2
                                 },
                                 "border_radius": {
                                   "unit": "px",
@@ -329,11 +324,12 @@
                                 "padding": {
                                   "unit": "px",
                                   "top": "14",
-                                  "right": "28",
+                                  "right": "24",
                                   "bottom": "14",
-                                  "left": "28",
+                                  "left": "24",
                                   "isLinked": false
                                 },
+                                "css_classes": "cl-btn-nowrap",
                                 "border_border": "solid",
                                 "border_width": {
                                   "unit": "px",
@@ -343,9 +339,7 @@
                                   "left": "1",
                                   "isLinked": true
                                 },
-                                "border_color": "rgba(255,255,255,0.3)",
-                                "typography_typography": "custom",
-                                "css_classes": "cl-btn-nowrap"
+                                "border_color": "rgba(255,255,255,0.35)"
                               }
                             }
                           ]
@@ -353,11 +347,12 @@
                       ]
                     },
                     {
-                      "id": "56edbf92",
+                      "id": "101c6f93",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
                         "container_type": "flex",
+                        "content_width": "full",
                         "flex_direction": "row",
                         "flex_direction_tablet": "column",
                         "flex_direction_mobile": "column",
@@ -387,20 +382,20 @@
                           "left": "0",
                           "isLinked": false
                         },
-                        "border_color": "rgba(255,255,255,0.12)",
-                        "content_width": "full"
+                        "border_color": "rgba(255,255,255,0.12)"
                       },
                       "elements": [
                         {
-                          "id": "ded55067",
+                          "id": "c77141e8",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
                             "container_type": "flex",
+                            "content_width": "full",
                             "flex_direction": "column",
                             "width": {
                               "unit": "%",
-                              "size": 30
+                              "size": 31
                             },
                             "width_tablet": {
                               "unit": "%",
@@ -410,12 +405,11 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1,
-                            "content_width": "full"
+                            "flex_shrink": 1
                           },
                           "elements": [
                             {
-                              "id": "9cf08e91",
+                              "id": "6cfcb064",
                               "elType": "widget",
                               "isInner": false,
                               "widgetType": "heading",
@@ -423,23 +417,24 @@
                                 "title": "500+",
                                 "header_size": "h3",
                                 "title_color": "#c5a880",
+                                "typography_typography": "custom",
                                 "typography_font_family": "Cormorant Garamond",
                                 "typography_font_weight": "600",
                                 "typography_font_size": {
                                   "unit": "px",
                                   "size": 32
-                                },
-                                "typography_typography": "custom"
+                                }
                               }
                             },
                             {
-                              "id": "9401010e",
+                              "id": "a1823494",
                               "elType": "widget",
                               "isInner": false,
                               "widgetType": "text-editor",
                               "settings": {
                                 "editor": "Jaipur Artisans",
                                 "text_color": "rgba(255,255,255,0.7)",
+                                "typography_typography": "custom",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_size": {
                                   "unit": "px",
@@ -448,22 +443,22 @@
                                 "typography_line_height": {
                                   "unit": "em",
                                   "size": 1.6
-                                },
-                                "typography_typography": "custom"
+                                }
                               }
                             }
                           ]
                         },
                         {
-                          "id": "68b2ede4",
+                          "id": "eb47599f",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
                             "container_type": "flex",
+                            "content_width": "full",
                             "flex_direction": "column",
                             "width": {
                               "unit": "%",
-                              "size": 30
+                              "size": 31
                             },
                             "width_tablet": {
                               "unit": "%",
@@ -473,12 +468,11 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1,
-                            "content_width": "full"
+                            "flex_shrink": 1
                           },
                           "elements": [
                             {
-                              "id": "180f2d0f",
+                              "id": "c121fc10",
                               "elType": "widget",
                               "isInner": false,
                               "widgetType": "heading",
@@ -486,23 +480,24 @@
                                 "title": "100%",
                                 "header_size": "h3",
                                 "title_color": "#c5a880",
+                                "typography_typography": "custom",
                                 "typography_font_family": "Cormorant Garamond",
                                 "typography_font_weight": "600",
                                 "typography_font_size": {
                                   "unit": "px",
                                   "size": 32
-                                },
-                                "typography_typography": "custom"
+                                }
                               }
                             },
                             {
-                              "id": "7792530b",
+                              "id": "d860eca9",
                               "elType": "widget",
                               "isInner": false,
                               "widgetType": "text-editor",
                               "settings": {
                                 "editor": "Hallmarked Craft",
                                 "text_color": "rgba(255,255,255,0.7)",
+                                "typography_typography": "custom",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_size": {
                                   "unit": "px",
@@ -511,22 +506,22 @@
                                 "typography_line_height": {
                                   "unit": "em",
                                   "size": 1.6
-                                },
-                                "typography_typography": "custom"
+                                }
                               }
                             }
                           ]
                         },
                         {
-                          "id": "fe18086a",
+                          "id": "30a901c7",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
                             "container_type": "flex",
+                            "content_width": "full",
                             "flex_direction": "column",
                             "width": {
                               "unit": "%",
-                              "size": 30
+                              "size": 31
                             },
                             "width_tablet": {
                               "unit": "%",
@@ -536,12 +531,11 @@
                               "unit": "%",
                               "size": 100
                             },
-                            "flex_shrink": 1,
-                            "content_width": "full"
+                            "flex_shrink": 1
                           },
                           "elements": [
                             {
-                              "id": "fe413ed3",
+                              "id": "0c4a0c21",
                               "elType": "widget",
                               "isInner": false,
                               "widgetType": "heading",
@@ -549,23 +543,24 @@
                                 "title": "4.9 / 5",
                                 "header_size": "h3",
                                 "title_color": "#c5a880",
+                                "typography_typography": "custom",
                                 "typography_font_family": "Cormorant Garamond",
                                 "typography_font_weight": "600",
                                 "typography_font_size": {
                                   "unit": "px",
                                   "size": 32
-                                },
-                                "typography_typography": "custom"
+                                }
                               }
                             },
                             {
-                              "id": "baa2930a",
+                              "id": "5cd748be",
                               "elType": "widget",
                               "isInner": false,
                               "widgetType": "text-editor",
                               "settings": {
                                 "editor": "Customer Rating",
                                 "text_color": "rgba(255,255,255,0.7)",
+                                "typography_typography": "custom",
                                 "typography_font_family": "Montserrat",
                                 "typography_font_size": {
                                   "unit": "px",
@@ -574,8 +569,7 @@
                                 "typography_line_height": {
                                   "unit": "em",
                                   "size": 1.6
-                                },
-                                "typography_typography": "custom"
+                                }
                               }
                             }
                           ]
@@ -585,11 +579,12 @@
                   ]
                 },
                 {
-                  "id": "872f71d2",
+                  "id": "ff559b7a",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -604,65 +599,45 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-hero-model-showcase",
-                    "content_width": "full"
+                    "css_classes": "cl-hero-model-showcase"
                   },
                   "elements": [
                     {
-                      "id": "02dc11b9",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "image",
-                      "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
-                          "id": 145,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "border_radius": {
-                          "unit": "px",
-                          "top": "14",
-                          "right": "14",
-                          "bottom": "14",
-                          "left": "14",
-                          "isLinked": true
-                        },
-                        "css_classes": "cl-hero-model-card"
-                      }
-                    },
-                    {
-                      "id": "91e90005",
+                      "id": "dabe5232",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "html",
                       "settings": {
-                        "text_color": "#6b645c",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 15
-                        },
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.6
-                        },
-                        "css_classes": "cl-hero-badge-wrap",
-                        "typography_typography": "custom",
-                        "html": "<div class=\"cl-hero-price-tag\"><span>Sets from ₹2,499</span></div><div class=\"cl-hero-float-badge\"><i class=\"ri-crown-fill\"></i><div><strong>The Empress Rajputana Edit</strong><span>Hand-Set Pachi Kundan &amp; Hydro Emeralds</span></div></div>"
+                        "html": "\n          <div class=\"cl-hero-model-card\">\n            <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\" alt=\"Bridal Kundan Jewellery Model\" class=\"cl-hero-model-img\">\n            <div class=\"cl-hero-price-tag\"><span>Sets from ₹2,499</span></div>\n            <div class=\"cl-hero-float-badge\">\n              <i class=\"ri-crown-fill\"></i>\n              <div>\n                <strong>The Empress Rajputana Edit</strong>\n                <span>Hand-Set Pachi Kundan &amp; Hydro Emeralds</span>\n              </div>\n            </div>\n          </div>\n        "
                       }
                     }
                   ]
                 }
               ]
+            },
+            {
+              "id": "da1209ca",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "html",
+              "settings": {
+                "html": "\n      <div class=\"cl-banner-thumbs-grid\">\n        <a href=\"collections/?cat=kundan\" class=\"cl-banner-thumb active\">\n          <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\" alt=\"Sawwaisa Bridal\">\n          <div><strong>Sawwaisa Bridal</strong><span>Pachi Kundan</span></div>\n        </a>\n        <a href=\"meenakari-bangles/\" class=\"cl-banner-thumb\">\n          <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\" alt=\"Vijay Bangles\">\n          <div><strong>Vijay Bangles</strong><span>Meera Meenakari</span></div>\n        </a>\n        <a href=\"anti-tarnish-daily/\" class=\"cl-banner-thumb\">\n          <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg\" alt=\"Raviva Anti-Tarnish\">\n          <div><strong>Raviva / Chahana</strong><span>18K Waterproof</span></div>\n        </a>\n        <a href=\"collections/?cat=oxidized\" class=\"cl-banner-thumb\">\n          <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/feeling-chhail-silver.jpg\" alt=\"Feeling Chhail\">\n          <div><strong>Feeling Chhail</strong><span>Oxidized Silver</span></div>\n        </a>\n      </div>\n    ",
+                "margin": {
+                  "unit": "px",
+                  "top": "40",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
             }
           ]
         }
       ]
     },
     {
-      "id": "7cb2ebc0",
+      "id": "45d91e41",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -694,7 +669,7 @@
       },
       "elements": [
         {
-          "id": "f872ee2c",
+          "id": "1dd67ea8",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -712,11 +687,12 @@
           },
           "elements": [
             {
-              "id": "66f03e38",
+              "id": "13e7a7f2",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "container_type": "flex",
+                "content_width": "full",
                 "flex_direction": "row",
                 "flex_direction_tablet": "column",
                 "flex_direction_mobile": "column",
@@ -728,16 +704,16 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                },
-                "content_width": "full"
+                }
               },
               "elements": [
                 {
-                  "id": "d1defb7a",
+                  "id": "3aa28aaf",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -751,12 +727,11 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "bded82db",
+                      "id": "c772e0da",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "icon-box",
@@ -770,17 +745,26 @@
                         "position": "top",
                         "primary_color": "#c5a880",
                         "title_color": "#23201e",
-                        "description_color": "#6b645c"
+                        "description_color": "#6b645c",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Cormorant Garamond",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": 22
+                        },
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Montserrat"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "9d62012c",
+                  "id": "3c09091c",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -794,12 +778,11 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "28e42181",
+                      "id": "0570fe64",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "icon-box",
@@ -813,17 +796,26 @@
                         "position": "top",
                         "primary_color": "#c5a880",
                         "title_color": "#23201e",
-                        "description_color": "#6b645c"
+                        "description_color": "#6b645c",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Cormorant Garamond",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": 22
+                        },
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Montserrat"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "d814a14a",
+                  "id": "0425ee4a",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -837,12 +829,11 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "242d493b",
+                      "id": "ba407958",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "icon-box",
@@ -856,17 +847,26 @@
                         "position": "top",
                         "primary_color": "#c5a880",
                         "title_color": "#23201e",
-                        "description_color": "#6b645c"
+                        "description_color": "#6b645c",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Cormorant Garamond",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": 22
+                        },
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Montserrat"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "338d4ae5",
+                  "id": "db51996e",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -880,12 +880,11 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "86e0f5c9",
+                      "id": "5da0d98e",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "icon-box",
@@ -899,7 +898,15 @@
                         "position": "top",
                         "primary_color": "#c5a880",
                         "title_color": "#23201e",
-                        "description_color": "#6b645c"
+                        "description_color": "#6b645c",
+                        "title_typography_typography": "custom",
+                        "title_typography_font_family": "Cormorant Garamond",
+                        "title_typography_font_size": {
+                          "unit": "px",
+                          "size": 22
+                        },
+                        "description_typography_typography": "custom",
+                        "description_typography_font_family": "Montserrat"
                       }
                     }
                   ]
@@ -911,7 +918,7 @@
       ]
     },
     {
-      "id": "cd13c885",
+      "id": "16814adf",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -933,7 +940,7 @@
       },
       "elements": [
         {
-          "id": "89484859",
+          "id": "dd97cabe",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -951,14 +958,15 @@
           },
           "elements": [
             {
-              "id": "0c726f91",
+              "id": "51e8dbf6",
               "elType": "widget",
               "isInner": false,
               "widgetType": "heading",
               "settings": {
-                "title": "Archival & Modern Universes",
+                "title": "ARCHIVAL & MODERN UNIVERSES",
                 "header_size": "span",
                 "title_color": "#9a7647",
+                "typography_typography": "custom",
                 "typography_font_family": "Montserrat",
                 "typography_font_weight": "600",
                 "typography_font_size": {
@@ -969,12 +977,11 @@
                   "unit": "px",
                   "size": 2.2
                 },
-                "align": "center",
-                "typography_typography": "custom"
+                "align": "center"
               }
             },
             {
-              "id": "6e85d211",
+              "id": "8476fdd6",
               "elType": "widget",
               "isInner": false,
               "widgetType": "heading",
@@ -982,6 +989,7 @@
                 "title": "Explore Haute Joaillerie Ateliers",
                 "header_size": "h2",
                 "title_color": "#1a1614",
+                "typography_typography": "custom",
                 "typography_font_family": "Cormorant Garamond",
                 "typography_font_weight": "600",
                 "typography_font_size": {
@@ -993,19 +1001,19 @@
                   "unit": "px",
                   "top": "8",
                   "right": "0",
-                  "bottom": "40",
+                  "bottom": "36",
                   "left": "0",
                   "isLinked": false
-                },
-                "typography_typography": "custom"
+                }
               }
             },
             {
-              "id": "cd1019cd",
+              "id": "aca73e55",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "container_type": "flex",
+                "content_width": "full",
                 "flex_direction": "row",
                 "flex_direction_tablet": "column",
                 "flex_direction_mobile": "column",
@@ -1017,16 +1025,16 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                },
-                "content_width": "full"
+                }
               },
               "elements": [
                 {
-                  "id": "b942c5b1",
+                  "id": "6875bf0b",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -1041,29 +1049,20 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-collection-card",
-                    "content_width": "full"
+                    "css_classes": "cl-collection-card"
                   },
                   "elements": [
                     {
-                      "id": "9ed9f537",
+                      "id": "fadd0087",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
-                          "id": 145,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Sawwaisa Pachi Kundan"
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\" alt=\"Sawwaisa Kundan\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     },
                     {
-                      "id": "1f3faa73",
+                      "id": "01df2464",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -1071,24 +1070,25 @@
                         "title": "Sawwaisa Kundan",
                         "header_size": "h3",
                         "title_color": "#1a1614",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
                         "typography_font_weight": "600",
                         "typography_font_size": {
                           "unit": "px",
                           "size": 20
                         },
-                        "align": "center",
-                        "typography_typography": "custom"
+                        "align": "center"
                       }
                     },
                     {
-                      "id": "66b4ac89",
+                      "id": "59b21f63",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "Hand-Set uncut polki & hydro emerald bridal suites.",
                         "text_color": "#6b645c",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -1098,29 +1098,29 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "align": "center",
-                        "typography_typography": "custom"
+                        "align": "center"
                       }
                     },
                     {
-                      "id": "8222da95",
+                      "id": "71dd0368",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "button",
                       "settings": {
                         "text": "View Atelier →",
                         "link": {
-                          "url": "collections.html?cat=kundan",
+                          "url": "collections/?cat=kundan",
                           "is_external": false,
                           "nofollow": false
                         },
                         "button_text_color": "#0f1513",
                         "background_color": "#c5a880",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_weight": "600",
                         "typography_letter_spacing": {
                           "unit": "px",
-                          "size": 1.5
+                          "size": 1.2
                         },
                         "border_radius": {
                           "unit": "px",
@@ -1132,25 +1132,25 @@
                         },
                         "padding": {
                           "unit": "px",
-                          "top": "8",
-                          "right": "16",
-                          "bottom": "8",
-                          "left": "16",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
                           "isLinked": false
                         },
-                        "align": "center",
-                        "typography_typography": "custom",
-                        "css_classes": "cl-btn-nowrap"
+                        "css_classes": "cl-btn-nowrap",
+                        "align": "center"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "a20b2974",
+                  "id": "942bd8e1",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -1165,29 +1165,20 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-collection-card",
-                    "content_width": "full"
+                    "css_classes": "cl-collection-card"
                   },
                   "elements": [
                     {
-                      "id": "643390d1",
+                      "id": "a93dd1e5",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg",
-                          "id": 146,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Meera Meenakari"
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\" alt=\"Meera Meenakari\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     },
                     {
-                      "id": "811b3260",
+                      "id": "d7fb90a0",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -1195,24 +1186,25 @@
                         "title": "Meera Meenakari",
                         "header_size": "h3",
                         "title_color": "#1a1614",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
                         "typography_font_weight": "600",
                         "typography_font_size": {
                           "unit": "px",
                           "size": 20
                         },
-                        "align": "center",
-                        "typography_typography": "custom"
+                        "align": "center"
                       }
                     },
                     {
-                      "id": "160ed575",
+                      "id": "ca3ae0c0",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "800°C kiln-fired peacock & lotus screw-locking kadas.",
                         "text_color": "#6b645c",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -1222,29 +1214,29 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "align": "center",
-                        "typography_typography": "custom"
+                        "align": "center"
                       }
                     },
                     {
-                      "id": "1b9386b1",
+                      "id": "10513d0a",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "button",
                       "settings": {
                         "text": "View Atelier →",
                         "link": {
-                          "url": "collections.html?cat=bangles",
+                          "url": "meenakari-bangles/",
                           "is_external": false,
                           "nofollow": false
                         },
                         "button_text_color": "#0f1513",
                         "background_color": "#c5a880",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_weight": "600",
                         "typography_letter_spacing": {
                           "unit": "px",
-                          "size": 1.5
+                          "size": 1.2
                         },
                         "border_radius": {
                           "unit": "px",
@@ -1256,25 +1248,25 @@
                         },
                         "padding": {
                           "unit": "px",
-                          "top": "8",
-                          "right": "16",
-                          "bottom": "8",
-                          "left": "16",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
                           "isLinked": false
                         },
-                        "align": "center",
-                        "typography_typography": "custom",
-                        "css_classes": "cl-btn-nowrap"
+                        "css_classes": "cl-btn-nowrap",
+                        "align": "center"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "2c9c3893",
+                  "id": "5adcb835",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -1289,29 +1281,20 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-collection-card",
-                    "content_width": "full"
+                    "css_classes": "cl-collection-card"
                   },
                   "elements": [
                     {
-                      "id": "d52b7447",
+                      "id": "f8aef72b",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg",
-                          "id": 147,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "18K Waterproof Daily"
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg\" alt=\"18K Waterproof\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     },
                     {
-                      "id": "b7643e97",
+                      "id": "2a4430a5",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -1319,24 +1302,25 @@
                         "title": "18K Waterproof",
                         "header_size": "h3",
                         "title_color": "#1a1614",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
                         "typography_font_weight": "600",
                         "typography_font_size": {
                           "unit": "px",
                           "size": 20
                         },
-                        "align": "center",
-                        "typography_typography": "custom"
+                        "align": "center"
                       }
                     },
                     {
-                      "id": "2473a6a8",
+                      "id": "cd686774",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "Sweatproof paperclip chains & clover bracelets.",
                         "text_color": "#6b645c",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -1346,29 +1330,29 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "align": "center",
-                        "typography_typography": "custom"
+                        "align": "center"
                       }
                     },
                     {
-                      "id": "f804e228",
+                      "id": "db5b693a",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "button",
                       "settings": {
                         "text": "View Atelier →",
                         "link": {
-                          "url": "anti-tarnish.html",
+                          "url": "anti-tarnish-daily/",
                           "is_external": false,
                           "nofollow": false
                         },
                         "button_text_color": "#0f1513",
                         "background_color": "#c5a880",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_weight": "600",
                         "typography_letter_spacing": {
                           "unit": "px",
-                          "size": 1.5
+                          "size": 1.2
                         },
                         "border_radius": {
                           "unit": "px",
@@ -1380,25 +1364,25 @@
                         },
                         "padding": {
                           "unit": "px",
-                          "top": "8",
-                          "right": "16",
-                          "bottom": "8",
-                          "left": "16",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
                           "isLinked": false
                         },
-                        "align": "center",
-                        "typography_typography": "custom",
-                        "css_classes": "cl-btn-nowrap"
+                        "css_classes": "cl-btn-nowrap",
+                        "align": "center"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "491c6c4a",
+                  "id": "a4c5e1a0",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -1413,29 +1397,20 @@
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-collection-card",
-                    "content_width": "full"
+                    "css_classes": "cl-collection-card"
                   },
                   "elements": [
                     {
-                      "id": "58794359",
+                      "id": "4ed6541a",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "image",
+                      "widgetType": "html",
                       "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/nazaakat-basra-pearls.jpg",
-                          "id": 148,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Nazaakat Basra Pearls"
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/nazaakat-basra-pearls.jpg\" alt=\"Basra Pearls\" class=\"cl-card-img\" loading=\"lazy\"></div>"
                       }
                     },
                     {
-                      "id": "4806d38c",
+                      "id": "74c4c72d",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -1443,24 +1418,25 @@
                         "title": "Basra Pearls",
                         "header_size": "h3",
                         "title_color": "#1a1614",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
                         "typography_font_weight": "600",
                         "typography_font_size": {
                           "unit": "px",
                           "size": 20
                         },
-                        "align": "center",
-                        "typography_typography": "custom"
+                        "align": "center"
                       }
                     },
                     {
-                      "id": "8859e0e9",
+                      "id": "bd199e02",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "Hand-strung baroque Basra pearls & multi-strand rani haars.",
                         "text_color": "#6b645c",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -1470,29 +1446,29 @@
                           "unit": "em",
                           "size": 1.6
                         },
-                        "align": "center",
-                        "typography_typography": "custom"
+                        "align": "center"
                       }
                     },
                     {
-                      "id": "0d5aa34f",
+                      "id": "1bc104c6",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "button",
                       "settings": {
                         "text": "View Atelier →",
                         "link": {
-                          "url": "collections.html?cat=pearls",
+                          "url": "collections/?cat=pearls",
                           "is_external": false,
                           "nofollow": false
                         },
                         "button_text_color": "#0f1513",
                         "background_color": "#c5a880",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_weight": "600",
                         "typography_letter_spacing": {
                           "unit": "px",
-                          "size": 1.5
+                          "size": 1.2
                         },
                         "border_radius": {
                           "unit": "px",
@@ -1504,15 +1480,14 @@
                         },
                         "padding": {
                           "unit": "px",
-                          "top": "8",
-                          "right": "16",
-                          "bottom": "8",
-                          "left": "16",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
                           "isLinked": false
                         },
-                        "align": "center",
-                        "typography_typography": "custom",
-                        "css_classes": "cl-btn-nowrap"
+                        "css_classes": "cl-btn-nowrap",
+                        "align": "center"
                       }
                     }
                   ]
@@ -1524,7 +1499,7 @@
       ]
     },
     {
-      "id": "76015a38",
+      "id": "af7e08b6",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1546,7 +1521,7 @@
       },
       "elements": [
         {
-          "id": "70a57236",
+          "id": "4d834c5b",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1564,14 +1539,15 @@
           },
           "elements": [
             {
-              "id": "0e860b4b",
+              "id": "63fbd2be",
               "elType": "widget",
               "isInner": false,
               "widgetType": "heading",
               "settings": {
-                "title": "Curated Signatures",
+                "title": "ICONIC CURATIONS",
                 "header_size": "span",
                 "title_color": "#9a7647",
+                "typography_typography": "custom",
                 "typography_font_family": "Montserrat",
                 "typography_font_weight": "600",
                 "typography_font_size": {
@@ -1582,19 +1558,825 @@
                   "unit": "px",
                   "size": 2.2
                 },
-                "align": "center",
-                "typography_typography": "custom"
+                "align": "center"
               }
             },
             {
-              "id": "b5274b48",
+              "id": "cb9a65a9",
               "elType": "widget",
               "isInner": false,
               "widgetType": "heading",
               "settings": {
-                "title": "Bestsellers & Timeless Acquisitions",
+                "title": "Most Coveted Pieces",
                 "header_size": "h2",
                 "title_color": "#1a1614",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "align": "center",
+                "margin": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "0",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "bae08301",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "Real model photography captures scale, drape, and light reflection. Explore our highest-rated bridal, meenakari, and waterproof daily icons.",
+                "text_color": "#6b645c",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6
+                },
+                "align": "center",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "40",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "755cf40b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_direction_tablet": "column",
+                "flex_direction_mobile": "column",
+                "flex_wrap": "wrap",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 25
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                }
+              },
+              "elements": [
+                {
+                  "id": "2f2b967d",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 31.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1,
+                    "css_classes": "cl-product-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "b7f6a403",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-prod-media\">\n            <span class=\"cl-prod-badge\">Best Seller</span>\n            <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\" alt=\"The Meera Royal Meenakari Kadas (Pair)\" class=\"cl-card-img\" loading=\"lazy\">\n          </div>\n          <div class=\"cl-prod-tag\">Jaipur Artisanal • Vijay Bangles Style</div>\n        "
+                      }
+                    },
+                    {
+                      "id": "4f2f330c",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "The Meera Royal Meenakari Kadas (Pair)",
+                        "header_size": "h3",
+                        "title_color": "#1a1614",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garamond",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "margin": {
+                          "unit": "px",
+                          "top": "6",
+                          "right": "0",
+                          "bottom": "8",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "52b653b5",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div class=\"cl-product-price\"><strong>₹2,850</strong> <span class=\"cl-price-old\">₹3,999</span> <span class=\"cl-discount-pill\">29% OFF</span></div>"
+                      }
+                    },
+                    {
+                      "id": "2a15f6e1",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Add to Bag",
+                        "link": {
+                          "url": "collections/",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "button_text_color": "#c5a880",
+                        "background_color": "#0f1513",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "css_classes": "cl-btn-nowrap"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2ddc4c66",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 31.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1,
+                    "css_classes": "cl-product-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "052cc8a3",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-prod-media\">\n            <span class=\"cl-prod-badge\">100% Waterproof</span>\n            <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/clover-bracelet-model.jpg\" alt=\"Aura 18K Anti-Tarnish Clover Bracelet\" class=\"cl-card-img\" loading=\"lazy\">\n          </div>\n          <div class=\"cl-prod-tag\">Demi-Fine • Chahana & Raviva Style</div>\n        "
+                      }
+                    },
+                    {
+                      "id": "73fdf64a",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Aura 18K Anti-Tarnish Clover Bracelet",
+                        "header_size": "h3",
+                        "title_color": "#1a1614",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garamond",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "margin": {
+                          "unit": "px",
+                          "top": "6",
+                          "right": "0",
+                          "bottom": "8",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "3a53581b",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div class=\"cl-product-price\"><strong>₹1,299</strong> <span class=\"cl-price-old\">₹1,899</span> <span class=\"cl-discount-pill\">31% OFF</span></div>"
+                      }
+                    },
+                    {
+                      "id": "93c887d5",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Add to Bag",
+                        "link": {
+                          "url": "collections/",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "button_text_color": "#c5a880",
+                        "background_color": "#0f1513",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "css_classes": "cl-btn-nowrap"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "a84b6d9a",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 31.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1,
+                    "css_classes": "cl-product-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "4f784291",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-prod-media\">\n            <span class=\"cl-prod-badge\">Bridal Choice</span>\n            <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\" alt=\"Padmavati Pachi Kundan & Emerald Choker Set\" class=\"cl-card-img\" loading=\"lazy\">\n          </div>\n          <div class=\"cl-prod-tag\">Sawwaisa & Jewellery Khazana Style</div>\n        "
+                      }
+                    },
+                    {
+                      "id": "38b11bd3",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Padmavati Pachi Kundan & Emerald Choker Set",
+                        "header_size": "h3",
+                        "title_color": "#1a1614",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garamond",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "margin": {
+                          "unit": "px",
+                          "top": "6",
+                          "right": "0",
+                          "bottom": "8",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "7aab1f2d",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div class=\"cl-product-price\"><strong>₹4,950</strong> <span class=\"cl-price-old\">₹7,200</span> <span class=\"cl-discount-pill\">31% OFF</span></div>"
+                      }
+                    },
+                    {
+                      "id": "f852d4d5",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Add to Bag",
+                        "link": {
+                          "url": "collections/",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "button_text_color": "#c5a880",
+                        "background_color": "#0f1513",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "css_classes": "cl-btn-nowrap"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2c1e9c41",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 31.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1,
+                    "css_classes": "cl-product-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "3beb2371",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-prod-media\">\n            <span class=\"cl-prod-badge\">Handcrafted</span>\n            <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/feeling-chhail-silver.jpg\" alt=\"Feeling Chhail Mirror-Work Ghungroo Chandbalis\" class=\"cl-card-img\" loading=\"lazy\">\n          </div>\n          <div class=\"cl-prod-tag\">Tribal Silver • Chhail Style</div>\n        "
+                      }
+                    },
+                    {
+                      "id": "7b9ee13b",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Feeling Chhail Mirror-Work Ghungroo Chandbalis",
+                        "header_size": "h3",
+                        "title_color": "#1a1614",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garamond",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "margin": {
+                          "unit": "px",
+                          "top": "6",
+                          "right": "0",
+                          "bottom": "8",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "e5c23b9c",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div class=\"cl-product-price\"><strong>₹1,450</strong> <span class=\"cl-price-old\">₹1,999</span> <span class=\"cl-discount-pill\">27% OFF</span></div>"
+                      }
+                    },
+                    {
+                      "id": "873f63bf",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Add to Bag",
+                        "link": {
+                          "url": "collections/",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "button_text_color": "#c5a880",
+                        "background_color": "#0f1513",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "css_classes": "cl-btn-nowrap"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2dcac531",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 31.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1,
+                    "css_classes": "cl-product-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "6ba02d76",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-prod-media\">\n            <span class=\"cl-prod-badge\">Sweatproof</span>\n            <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg\" alt=\"Parisian Croissant Dome Ring (Tarnish Free)\" class=\"cl-card-img\" loading=\"lazy\">\n          </div>\n          <div class=\"cl-prod-tag\">Arika & Raviva Minimalist Style</div>\n        "
+                      }
+                    },
+                    {
+                      "id": "3ea2d659",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Parisian Croissant Dome Ring (Tarnish Free)",
+                        "header_size": "h3",
+                        "title_color": "#1a1614",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garamond",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "margin": {
+                          "unit": "px",
+                          "top": "6",
+                          "right": "0",
+                          "bottom": "8",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "9df033de",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div class=\"cl-product-price\"><strong>₹899</strong> <span class=\"cl-price-old\">₹1,299</span> <span class=\"cl-discount-pill\">30% OFF</span></div>"
+                      }
+                    },
+                    {
+                      "id": "58e0b177",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Add to Bag",
+                        "link": {
+                          "url": "collections/",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "button_text_color": "#c5a880",
+                        "background_color": "#0f1513",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "css_classes": "cl-btn-nowrap"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "c6c2f276",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 31.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1,
+                    "css_classes": "cl-product-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "ee07a9a0",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-prod-media\">\n            <span class=\"cl-prod-badge\">Men's Classic</span>\n            <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/mens-cuban-kada.jpg\" alt=\"Sovereign 6mm Cuban Chain & Kada Set\" class=\"cl-card-img\" loading=\"lazy\">\n          </div>\n          <div class=\"cl-prod-tag\">Swashaa Men's Collection Style</div>\n        "
+                      }
+                    },
+                    {
+                      "id": "9300a138",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Sovereign 6mm Cuban Chain & Kada Set",
+                        "header_size": "h3",
+                        "title_color": "#1a1614",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garamond",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "margin": {
+                          "unit": "px",
+                          "top": "6",
+                          "right": "0",
+                          "bottom": "8",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "25191c52",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div class=\"cl-product-price\"><strong>₹1,699</strong> <span class=\"cl-price-old\">₹2,499</span> <span class=\"cl-discount-pill\">32% OFF</span></div>"
+                      }
+                    },
+                    {
+                      "id": "29bc866a",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Add to Bag",
+                        "link": {
+                          "url": "collections/",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "button_text_color": "#c5a880",
+                        "background_color": "#0f1513",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "css_classes": "cl-btn-nowrap"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2267fc08",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "row",
+        "justify_content": "center",
+        "align_items": "center",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#ffffff"
+      },
+      "elements": [
+        {
+          "id": "5d9e627a",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed",
+            "width": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1360
+            }
+          },
+          "elements": [
+            {
+              "id": "6ce29728",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "EDITORIAL LOOKBOOK",
+                "header_size": "span",
+                "title_color": "#9a7647",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2.2
+                },
+                "align": "center"
+              }
+            },
+            {
+              "id": "efc4097c",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "Shop The Curated Look",
+                "header_size": "h2",
+                "title_color": "#1a1614",
+                "typography_typography": "custom",
                 "typography_font_family": "Cormorant Garamond",
                 "typography_font_weight": "600",
                 "typography_font_size": {
@@ -1609,218 +2391,164 @@
                   "bottom": "40",
                   "left": "0",
                   "isLinked": false
-                },
-                "typography_typography": "custom"
+                }
               }
             },
             {
-              "id": "c9c5951f",
+              "id": "3be4a2af",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "container_type": "flex",
+                "content_width": "full",
                 "flex_direction": "row",
                 "flex_direction_tablet": "column",
                 "flex_direction_mobile": "column",
-                "flex_wrap": "wrap",
+                "flex_wrap": "nowrap",
                 "flex_gap": {
                   "unit": "px",
-                  "size": 25
+                  "size": 40
                 },
                 "width": {
                   "unit": "%",
                   "size": 100
                 },
-                "content_width": "full"
+                "align_items": "center"
               },
               "elements": [
                 {
-                  "id": "0255eaac",
+                  "id": "0172927d",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
-                      "size": 31.5
+                      "size": 48
                     },
                     "width_tablet": {
                       "unit": "%",
-                      "size": 48
+                      "size": 100
                     },
                     "width_mobile": {
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "css_classes": "cl-product-card",
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "fee98ef3",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "image",
-                      "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg",
-                          "id": 145,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Empress Rajputana Choker"
-                      }
-                    },
-                    {
-                      "id": "c8c2db56",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "heading",
-                      "settings": {
-                        "title": "Pachi Kundan & Pearl Choker",
-                        "header_size": "h3",
-                        "title_color": "#1a1614",
-                        "typography_font_family": "Cormorant Garamond",
-                        "typography_font_weight": "600",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 18
-                        },
-                        "typography_typography": "custom"
-                      }
-                    },
-                    {
-                      "id": "cacb5aa1",
+                      "id": "5791d11a",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "html",
                       "settings": {
-                        "text_color": "#6b645c",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 15
-                        },
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.6
-                        },
-                        "typography_typography": "custom",
-                        "html": "<div class=\"cl-product-price\"><strong>₹4,950</strong> <span class=\"cl-price-old\">₹6,800</span></div>"
-                      }
-                    },
-                    {
-                      "id": "228a7824",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "button",
-                      "settings": {
-                        "text": "Acquire Piece",
-                        "link": {
-                          "url": "product-detail.html",
-                          "is_external": false,
-                          "nofollow": false
-                        },
-                        "button_text_color": "#c5a880",
-                        "background_color": "#0f1513",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_weight": "600",
-                        "typography_letter_spacing": {
-                          "unit": "px",
-                          "size": 1.5
-                        },
-                        "border_radius": {
-                          "unit": "px",
-                          "top": "4",
-                          "right": "4",
-                          "bottom": "4",
-                          "left": "4",
-                          "isLinked": true
-                        },
-                        "padding": {
-                          "unit": "px",
-                          "top": "14",
-                          "right": "28",
-                          "bottom": "14",
-                          "left": "28",
-                          "isLinked": false
-                        },
-                        "typography_typography": "custom",
-                        "css_classes": "cl-btn-nowrap"
+                        "html": "<div class=\"cl-lookbook-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/kundan-bridal-model.jpg\" alt=\"Royal Wedding Model Editorial Shoot\" class=\"cl-lookbook-img\" loading=\"lazy\"></div>"
                       }
                     }
                   ]
                 },
                 {
-                  "id": "32b67763",
+                  "id": "1df8ff9c",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
-                      "size": 31.5
+                      "size": 48
                     },
                     "width_tablet": {
                       "unit": "%",
-                      "size": 48
+                      "size": 100
                     },
                     "width_mobile": {
                       "unit": "%",
                       "size": 100
                     },
                     "flex_shrink": 1,
-                    "css_classes": "cl-product-card",
-                    "content_width": "full"
+                    "padding": {
+                      "unit": "px",
+                      "top": "30",
+                      "right": "30",
+                      "bottom": "30",
+                      "left": "30",
+                      "isLinked": true
+                    },
+                    "background_background": "classic",
+                    "background_color": "#fdfbf7",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    },
+                    "css_classes": "cl-bundle-panel"
                   },
                   "elements": [
                     {
-                      "id": "7309233a",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "image",
-                      "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg",
-                          "id": 146,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Meera Peacock Bangles"
-                      }
-                    },
-                    {
-                      "id": "79d23f22",
+                      "id": "7d5cc0a3",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
                       "settings": {
-                        "title": "Meera Peacock Meenakari Kadas",
+                        "title": "THE EMPRESS BRIDAL EDIT",
+                        "header_size": "span",
+                        "title_color": "#9a7647",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 2
+                        }
+                      }
+                    },
+                    {
+                      "id": "a3132ba1",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Royal Jaipur Rajputana Ensemble",
                         "header_size": "h3",
                         "title_color": "#1a1614",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
                         "typography_font_weight": "600",
                         "typography_font_size": {
                           "unit": "px",
-                          "size": 18
+                          "size": 30
                         },
-                        "typography_typography": "custom"
+                        "margin": {
+                          "unit": "px",
+                          "top": "6",
+                          "right": "0",
+                          "bottom": "12",
+                          "left": "0",
+                          "isLinked": false
+                        }
                       }
                     },
                     {
-                      "id": "37c2cd3c",
+                      "id": "1999833a",
                       "elType": "widget",
                       "isInner": false,
-                      "widgetType": "html",
+                      "widgetType": "text-editor",
                       "settings": {
+                        "editor": "As featured in Vogue Wedding Book. Hand-crafted with uncut stones, 24K micron gold dipping, and authentic Jaipuri meenakari work.",
                         "text_color": "#6b645c",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -1829,30 +2557,38 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        },
-                        "typography_typography": "custom",
-                        "html": "<div class=\"cl-product-price\"><strong>₹1,850</strong> <span class=\"cl-price-old\">₹2,400</span></div>"
+                        }
                       }
                     },
                     {
-                      "id": "6380a1e5",
+                      "id": "f5690ac3",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-bundle-list\">\n            <div class=\"cl-bundle-item\">\n              <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/bridal-choker-detail.jpg\" alt=\"Choker\">\n              <div><strong>1. Pachi Kundan &amp; Pearl Choker</strong><span>Hand-woven dori • Hydro green drops</span></div>\n              <strong class=\"cl-b-price\">₹4,950</strong>\n            </div>\n            <div class=\"cl-bundle-item\">\n              <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\" alt=\"Meera Bangles\">\n              <div><strong>2. Meera Meenakari Peacock Kadas (Pair)</strong><span>Jaipur Karigari • Screw locking</span></div>\n              <strong class=\"cl-b-price\">₹2,850</strong>\n            </div>\n            <div class=\"cl-bundle-item\">\n              <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/silver-chandbali-craft.jpg\" alt=\"Chandbalis\">\n              <div><strong>3. Jadau Polki Chandbali Earrings</strong><span>22K Gold Wash • Lightweight back</span></div>\n              <strong class=\"cl-b-price\">₹1,850</strong>\n            </div>\n          </div>\n        "
+                      }
+                    },
+                    {
+                      "id": "d2f7ba3c",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "button",
                       "settings": {
-                        "text": "Acquire Piece",
+                        "text": "Acquire Complete Bridal Look (₹9,650) →",
                         "link": {
-                          "url": "product-detail.html",
+                          "url": "collections/?cat=kundan",
                           "is_external": false,
                           "nofollow": false
                         },
-                        "button_text_color": "#c5a880",
-                        "background_color": "#0f1513",
+                        "button_text_color": "#0f1513",
+                        "background_color": "#c5a880",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_weight": "600",
                         "typography_letter_spacing": {
                           "unit": "px",
-                          "size": 1.5
+                          "size": 1.2
                         },
                         "border_radius": {
                           "unit": "px",
@@ -1865,134 +2601,20 @@
                         "padding": {
                           "unit": "px",
                           "top": "14",
-                          "right": "28",
+                          "right": "24",
                           "bottom": "14",
-                          "left": "28",
+                          "left": "24",
                           "isLinked": false
                         },
-                        "typography_typography": "custom",
-                        "css_classes": "cl-btn-nowrap"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "f06214cd",
-                  "elType": "container",
-                  "isInner": true,
-                  "settings": {
-                    "container_type": "flex",
-                    "flex_direction": "column",
-                    "width": {
-                      "unit": "%",
-                      "size": 31.5
-                    },
-                    "width_tablet": {
-                      "unit": "%",
-                      "size": 48
-                    },
-                    "width_mobile": {
-                      "unit": "%",
-                      "size": 100
-                    },
-                    "flex_shrink": 1,
-                    "css_classes": "cl-product-card",
-                    "content_width": "full"
-                  },
-                  "elements": [
-                    {
-                      "id": "3bb70692",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "image",
-                      "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/anti-tarnish-18k-gold.jpg",
-                          "id": 147,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "18K Clover Necklace"
-                      }
-                    },
-                    {
-                      "id": "1cd1ebac",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "heading",
-                      "settings": {
-                        "title": "18K PVD Four-Leaf Clover Necklace",
-                        "header_size": "h3",
-                        "title_color": "#1a1614",
-                        "typography_font_family": "Cormorant Garamond",
-                        "typography_font_weight": "600",
-                        "typography_font_size": {
+                        "css_classes": "cl-btn-nowrap",
+                        "margin": {
                           "unit": "px",
-                          "size": 18
-                        },
-                        "typography_typography": "custom"
-                      }
-                    },
-                    {
-                      "id": "7c79470f",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "html",
-                      "settings": {
-                        "text_color": "#6b645c",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 15
-                        },
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.6
-                        },
-                        "typography_typography": "custom",
-                        "html": "<div class=\"cl-product-price\"><strong>₹1,150</strong> <span class=\"cl-price-old\">₹1,699</span></div>"
-                      }
-                    },
-                    {
-                      "id": "2d6b3dcb",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "button",
-                      "settings": {
-                        "text": "Acquire Piece",
-                        "link": {
-                          "url": "product-detail.html",
-                          "is_external": false,
-                          "nofollow": false
-                        },
-                        "button_text_color": "#c5a880",
-                        "background_color": "#0f1513",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_weight": "600",
-                        "typography_letter_spacing": {
-                          "unit": "px",
-                          "size": 1.5
-                        },
-                        "border_radius": {
-                          "unit": "px",
-                          "top": "4",
-                          "right": "4",
-                          "bottom": "4",
-                          "left": "4",
-                          "isLinked": true
-                        },
-                        "padding": {
-                          "unit": "px",
-                          "top": "14",
-                          "right": "28",
-                          "bottom": "14",
-                          "left": "28",
+                          "top": "20",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
                           "isLinked": false
-                        },
-                        "typography_typography": "custom",
-                        "css_classes": "cl-btn-nowrap"
+                        }
                       }
                     }
                   ]
@@ -2004,7 +2626,605 @@
       ]
     },
     {
-      "id": "57924afb",
+      "id": "5050488c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "row",
+        "justify_content": "center",
+        "align_items": "center",
+        "padding": {
+          "unit": "px",
+          "top": "85",
+          "right": "20",
+          "bottom": "85",
+          "left": "20",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#0a0e0d"
+      },
+      "elements": [
+        {
+          "id": "1e74a653",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed",
+            "width": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1360
+            }
+          },
+          "elements": [
+            {
+              "id": "63ef990c",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "REAL-TIME 3D EXPERIENCE",
+                "header_size": "span",
+                "title_color": "#c5a880",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2.2
+                },
+                "align": "center"
+              }
+            },
+            {
+              "id": "44a0e6b6",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "The 3D Haute Joaillerie Atelier",
+                "header_size": "h2",
+                "title_color": "#ffffff",
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "align": "center",
+                "margin": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "0",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "75f8d162",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "Inspect and customize our signature handcrafted Sovereign Solitaire Ring in 18K Solid Gold with your choice of D-Flawless Diamond, Zambian Emerald, or Burmese Ruby.",
+                "text_color": "rgba(255,255,255,0.75)",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6
+                },
+                "align": "center",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "40",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "7f43ba84",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_direction_tablet": "column",
+                "flex_direction_mobile": "column",
+                "flex_wrap": "nowrap",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "align_items": "center"
+              },
+              "elements": [
+                {
+                  "id": "80b4e72d",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1
+                  },
+                  "elements": [
+                    {
+                      "id": "f406e754",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-hero-model-card\">\n            <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/silver-chandbali-craft.jpg\" alt=\"The Sovereign Solitaire Ring\" class=\"cl-card-img\" style=\"height:400px;object-fit:cover;\">\n            <div class=\"cl-hero-float-badge\"><i class=\"ri-3d-rotation-line\"></i><div><strong>360° Bespoke Solitaire Studio</strong><span>6-Prong Cathedral Setting • 18K Solid Gold</span></div></div>\n          </div>\n        "
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "02033722",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1
+                  },
+                  "elements": [
+                    {
+                      "id": "ff777d0a",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "The Sovereign Solitaire Ring",
+                        "header_size": "h3",
+                        "title_color": "#e6ca9c",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garamond",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 32
+                        }
+                      }
+                    },
+                    {
+                      "id": "ddf2bc5e",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Crafted with a brilliant-cut center stone held in a 6-prong cathedral setting of solid 18K hallmarked gold.",
+                        "text_color": "rgba(255,255,255,0.8)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6
+                        },
+                        "margin": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "0",
+                          "bottom": "20",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "a4cf1a45",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "icon-list",
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "text": "D-Flawless White Diamond & VVS1 Moissanite Options",
+                            "icon": {
+                              "value": "ri-checkbox-circle-line",
+                              "library": "remix"
+                            },
+                            "link": null
+                          },
+                          {
+                            "text": "Royal Jaipur Zambian Emerald & Burmese Pigeon-Blood Ruby",
+                            "icon": {
+                              "value": "ri-checkbox-circle-line",
+                              "library": "remix"
+                            },
+                            "link": null
+                          },
+                          {
+                            "text": "Kashmir Velvet Sapphire & Canary Yellow Solitaire",
+                            "icon": {
+                              "value": "ri-checkbox-circle-line",
+                              "library": "remix"
+                            },
+                            "link": null
+                          },
+                          {
+                            "text": "Custom Engraving & BIS Hallmarked Certificate",
+                            "icon": {
+                              "value": "ri-checkbox-circle-line",
+                              "library": "remix"
+                            },
+                            "link": null
+                          }
+                        ],
+                        "icon_color": "#c5a880",
+                        "text_color": "#ffffff",
+                        "text_typography_typography": "custom",
+                        "text_typography_font_family": "Montserrat"
+                      }
+                    },
+                    {
+                      "id": "e307549f",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Customize in Bespoke Studio →",
+                        "link": {
+                          "url": "contact-us/",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "button_text_color": "#0f1513",
+                        "background_color": "#c5a880",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "css_classes": "cl-btn-nowrap",
+                        "margin": {
+                          "unit": "px",
+                          "top": "24",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "95ed2eb3",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "row",
+        "justify_content": "center",
+        "align_items": "center",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#fdfbf7"
+      },
+      "elements": [
+        {
+          "id": "77d04012",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed",
+            "width": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1360
+            }
+          },
+          "elements": [
+            {
+              "id": "99c22ee5",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_direction_tablet": "column",
+                "flex_direction_mobile": "column",
+                "flex_wrap": "nowrap",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "align_items": "center"
+              },
+              "elements": [
+                {
+                  "id": "f391e6d4",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 50
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1
+                  },
+                  "elements": [
+                    {
+                      "id": "50c29d09",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "PERFECT FIT GUARANTEED",
+                        "header_size": "span",
+                        "title_color": "#9a7647",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 2
+                        }
+                      }
+                    },
+                    {
+                      "id": "bb25d72b",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "The Vijay Bangles Sizing & Craft Guide",
+                        "header_size": "h2",
+                        "title_color": "#1a1614",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Cormorant Garamond",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 38
+                        },
+                        "margin": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "0",
+                          "bottom": "14",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "19e17265",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Traditional Indian bangles and kadas require exact wrist measurements. Our interactive sizing assistant ensures you receive the precise diameter for effortless gliding and screw-lock security.",
+                        "text_color": "#6b645c",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6
+                        }
+                      }
+                    },
+                    {
+                      "id": "3d053bd3",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-bangle-sizes-pills\">\n            <span><strong>2.2</strong> (54 mm)</span>\n            <span><strong>2.4</strong> (57 mm)</span>\n            <span class=\"active\"><strong>2.6</strong> (60 mm)</span>\n            <span><strong>2.8</strong> (64 mm)</span>\n            <span><strong>2.10</strong> (67 mm)</span>\n          </div>\n        "
+                      }
+                    },
+                    {
+                      "id": "b809aade",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Open Full Bangle Studio & Guide →",
+                        "link": {
+                          "url": "meenakari-bangles/",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "button_text_color": "#0f1513",
+                        "background_color": "#c5a880",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_weight": "600",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "4",
+                          "bottom": "4",
+                          "left": "4",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "24",
+                          "bottom": "14",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "css_classes": "cl-btn-nowrap",
+                        "margin": {
+                          "unit": "px",
+                          "top": "20",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "0d13786f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "width": {
+                      "unit": "%",
+                      "size": 46
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_shrink": 1
+                  },
+                  "elements": [
+                    {
+                      "id": "6d041dbd",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "\n          <div class=\"cl-hero-model-card\">\n            <img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/meera-meenakari-bangles.jpg\" alt=\"Meera Meenakari Bangles Stack\" class=\"cl-card-img\" style=\"height:420px;object-fit:cover;\">\n            <div class=\"cl-hero-float-badge\"><i class=\"ri-fire-line\"></i><div><strong>Hand-Fired Meenakari Enameling</strong><span>800°C kiln firing locks vivid peacock blues &amp; greens</span></div></div>\n          </div>\n        "
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3d12b851",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -2027,7 +3247,7 @@
       },
       "elements": [
         {
-          "id": "c8dc1a88",
+          "id": "981a874b",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -2045,11 +3265,12 @@
           },
           "elements": [
             {
-              "id": "7d1a576e",
+              "id": "60a9828f",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "container_type": "flex",
+                "content_width": "full",
                 "flex_direction": "row",
                 "flex_direction_tablet": "column",
                 "flex_direction_mobile": "column",
@@ -2062,16 +3283,16 @@
                   "unit": "%",
                   "size": 100
                 },
-                "align_items": "center",
-                "content_width": "full"
+                "align_items": "center"
               },
               "elements": [
                 {
-                  "id": "a2dc7f42",
+                  "id": "87bb207b",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -2085,12 +3306,11 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "e2b92eb1",
+                      "id": "b6ca1bdd",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -2098,6 +3318,7 @@
                         "title": "PVD VACUUM METALLURGY",
                         "header_size": "span",
                         "title_color": "#c5a880",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_weight": "600",
                         "typography_font_size": {
@@ -2107,12 +3328,11 @@
                         "typography_letter_spacing": {
                           "unit": "px",
                           "size": 2.2
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     },
                     {
-                      "id": "b410abc5",
+                      "id": "b6a9813e",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -2120,6 +3340,7 @@
                         "title": "Science of 18K Anti-Tarnish Daily Gold",
                         "header_size": "h2",
                         "title_color": "#ffffff",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
                         "typography_font_weight": "400",
                         "typography_font_size": {
@@ -2133,18 +3354,18 @@
                           "bottom": "20",
                           "left": "0",
                           "isLinked": false
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     },
                     {
-                      "id": "1e037eac",
+                      "id": "13e2c03c",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "Unlike flash electroplating that flakes in 2 months, our Demi-Fine series uses Physical Vapor Deposition (PVD). Titanium-grade 316L stainless steel cores are placed inside a high-temperature vacuum chamber, vaporizing 18-karat real gold onto the molecular surface.",
+                        "editor": "Unlike flash electroplating that flakes in 2 months, our Demi-Fine series uses Physical Vapor Deposition (PVD). Titanium-grade 316L stainless steel cores are bonded with 18-karat real gold inside a vacuum chamber.",
                         "text_color": "rgba(255,255,255,0.8)",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -2161,12 +3382,11 @@
                           "bottom": "24",
                           "left": "0",
                           "isLinked": false
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     },
                     {
-                      "id": "40ecaf27",
+                      "id": "ed51ba00",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "icon-list",
@@ -2206,28 +3426,31 @@
                           }
                         ],
                         "icon_color": "#c5a880",
-                        "text_color": "#ffffff"
+                        "text_color": "#ffffff",
+                        "text_typography_typography": "custom",
+                        "text_typography_font_family": "Montserrat"
                       }
                     },
                     {
-                      "id": "7af0a03b",
+                      "id": "91048768",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "button",
                       "settings": {
                         "text": "Explore Anti-Tarnish Daily →",
                         "link": {
-                          "url": "anti-tarnish.html",
+                          "url": "anti-tarnish-daily/",
                           "is_external": false,
                           "nofollow": false
                         },
                         "button_text_color": "#0f1513",
                         "background_color": "#c5a880",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_weight": "600",
                         "typography_letter_spacing": {
                           "unit": "px",
-                          "size": 1.5
+                          "size": 1.2
                         },
                         "border_radius": {
                           "unit": "px",
@@ -2240,11 +3463,12 @@
                         "padding": {
                           "unit": "px",
                           "top": "14",
-                          "right": "28",
+                          "right": "24",
                           "bottom": "14",
-                          "left": "28",
+                          "left": "24",
                           "isLinked": false
                         },
+                        "css_classes": "cl-btn-nowrap",
                         "margin": {
                           "unit": "px",
                           "top": "28",
@@ -2252,19 +3476,18 @@
                           "bottom": "0",
                           "left": "0",
                           "isLinked": false
-                        },
-                        "typography_typography": "custom",
-                        "css_classes": "cl-btn-nowrap"
+                        }
                       }
                     }
                   ]
                 },
                 {
-                  "id": "488b17a8",
+                  "id": "c8220fe7",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -2278,44 +3501,24 @@
                       "unit": "%",
                       "size": 100
                     },
-                    "flex_shrink": 1,
-                    "content_width": "full"
+                    "flex_shrink": 1
                   },
                   "elements": [
                     {
-                      "id": "43b1a806",
-                      "elType": "widget",
-                      "isInner": false,
-                      "widgetType": "image",
-                      "settings": {
-                        "image": {
-                          "url": "https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg",
-                          "id": 149,
-                          "size": "",
-                          "alt": "",
-                          "source": "library"
-                        },
-                        "caption": "",
-                        "alt_text": "Anti-Tarnish Chain Metallurgy"
-                      }
-                    },
-                    {
-                      "id": "675d09cc",
+                      "id": "ec292c99",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "html",
                       "settings": {
-                        "text_color": "#6b645c",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 15
-                        },
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.6
-                        },
-                        "typography_typography": "custom",
+                        "html": "<div class=\"cl-card-img-wrap\"><img src=\"https://demo.webizsquare.com/radhikapracticeclaude/wp-content/uploads/2026/11/pvd-gold-chain-closeup.jpg\" alt=\"Anti-Tarnish Chain Metallurgy\" class=\"cl-card-img\" loading=\"lazy\"></div>"
+                      }
+                    },
+                    {
+                      "id": "5060a997",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "html",
+                      "settings": {
                         "html": "<div class=\"cl-spec-box\"><div class=\"cl-spec-row\"><span>Core Metal:</span><strong>Medical-Grade 316L Stainless Steel</strong></div><div class=\"cl-spec-row\"><span>Bonding Method:</span><strong>Aerospace Vacuum PVD @ 450°C</strong></div><div class=\"cl-spec-row\"><span>Gold Coating:</span><strong>18 Karat Real Gold (Hallmarked)</strong></div><div class=\"cl-spec-row\"><span>Warranty:</span><strong>Lifetime Replacement Certificate</strong></div></div>"
                       }
                     }
@@ -2328,7 +3531,7 @@
       ]
     },
     {
-      "id": "407641f0",
+      "id": "08ede2ac",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -2350,7 +3553,7 @@
       },
       "elements": [
         {
-          "id": "0fe6fb66",
+          "id": "d45d0948",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -2368,14 +3571,15 @@
           },
           "elements": [
             {
-              "id": "85a64ba8",
+              "id": "67ec5e59",
               "elType": "widget",
               "isInner": false,
               "widgetType": "heading",
               "settings": {
-                "title": "Words of Connoisseurs",
+                "title": "WORDS OF CONNOISSEURS",
                 "header_size": "span",
                 "title_color": "#9a7647",
+                "typography_typography": "custom",
                 "typography_font_family": "Montserrat",
                 "typography_font_weight": "600",
                 "typography_font_size": {
@@ -2386,12 +3590,11 @@
                   "unit": "px",
                   "size": 2.2
                 },
-                "align": "center",
-                "typography_typography": "custom"
+                "align": "center"
               }
             },
             {
-              "id": "bf4ff896",
+              "id": "a9763064",
               "elType": "widget",
               "isInner": false,
               "widgetType": "heading",
@@ -2399,6 +3602,7 @@
                 "title": "Patron Testimonials & Bridal Stories",
                 "header_size": "h2",
                 "title_color": "#1a1614",
+                "typography_typography": "custom",
                 "typography_font_family": "Cormorant Garamond",
                 "typography_font_weight": "600",
                 "typography_font_size": {
@@ -2413,16 +3617,16 @@
                   "bottom": "40",
                   "left": "0",
                   "isLinked": false
-                },
-                "typography_typography": "custom"
+                }
               }
             },
             {
-              "id": "90a87887",
+              "id": "c09bca85",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "container_type": "flex",
+                "content_width": "full",
                 "flex_direction": "row",
                 "flex_direction_tablet": "column",
                 "flex_direction_mobile": "column",
@@ -2434,16 +3638,16 @@
                 "width": {
                   "unit": "%",
                   "size": 100
-                },
-                "content_width": "full"
+                }
               },
               "elements": [
                 {
-                  "id": "b6ca36bd",
+                  "id": "77b9e97a",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -2476,18 +3680,18 @@
                       "left": "8",
                       "isLinked": true
                     },
-                    "css_classes": "cl-review-card",
-                    "content_width": "full"
+                    "css_classes": "cl-review-card"
                   },
                   "elements": [
                     {
-                      "id": "808a272b",
+                      "id": "cac79585",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "“The Empress Rajputana choker made my wedding look breathtaking. The uncut polki setting and hydro emeralds rivaled bespoke pieces five times the price. Truly royal craftsmanship.”",
                         "text_color": "#6b645c",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -2496,12 +3700,11 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     },
                     {
-                      "id": "133af180",
+                      "id": "f0957d1a",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -2509,23 +3712,24 @@
                         "title": "Gayatri Varma",
                         "header_size": "h4",
                         "title_color": "#1a1614",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
                         "typography_font_weight": "600",
                         "typography_font_size": {
                           "unit": "px",
-                          "size": 16
-                        },
-                        "typography_typography": "custom"
+                          "size": 18
+                        }
                       }
                     },
                     {
-                      "id": "221654fa",
+                      "id": "ddbb91ec",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "<small>Jaipur Wedding Bride &bull; Verified Patron</small>",
                         "text_color": "#9a7647",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -2534,18 +3738,18 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     }
                   ]
                 },
                 {
-                  "id": "36f1e140",
+                  "id": "01f991ce",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -2578,18 +3782,18 @@
                       "left": "8",
                       "isLinked": true
                     },
-                    "css_classes": "cl-review-card",
-                    "content_width": "full"
+                    "css_classes": "cl-review-card"
                   },
                   "elements": [
                     {
-                      "id": "1849e3f9",
+                      "id": "4617a3df",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "“I have worn the 18K paperclip necklace in the shower and gym daily for 8 months. Not a single trace of tarnish or skin discoloration. Astonishing quality.”",
                         "text_color": "#6b645c",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -2598,12 +3802,11 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     },
                     {
-                      "id": "32bc2778",
+                      "id": "de627dc2",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -2611,23 +3814,24 @@
                         "title": "Rhea Sen",
                         "header_size": "h4",
                         "title_color": "#1a1614",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
                         "typography_font_weight": "600",
                         "typography_font_size": {
                           "unit": "px",
-                          "size": 16
-                        },
-                        "typography_typography": "custom"
+                          "size": 18
+                        }
                       }
                     },
                     {
-                      "id": "0ce1b766",
+                      "id": "aca9a729",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "<small>Mumbai &bull; Verified Everyday Patron</small>",
                         "text_color": "#9a7647",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -2636,18 +3840,18 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     }
                   ]
                 },
                 {
-                  "id": "d024609f",
+                  "id": "e9f8d010",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
                     "container_type": "flex",
+                    "content_width": "full",
                     "flex_direction": "column",
                     "width": {
                       "unit": "%",
@@ -2680,18 +3884,18 @@
                       "left": "8",
                       "isLinked": true
                     },
-                    "css_classes": "cl-review-card",
-                    "content_width": "full"
+                    "css_classes": "cl-review-card"
                   },
                   "elements": [
                     {
-                      "id": "a430893b",
+                      "id": "72d61afc",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "“The Meera Meenakari kadas are absolute poetry. The screw-locking mechanism is precision-engineered, and the 800°C kiln colors glow under natural sunlight.”",
                         "text_color": "#6b645c",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -2700,12 +3904,11 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     },
                     {
-                      "id": "d930b39d",
+                      "id": "4bf8578b",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "heading",
@@ -2713,23 +3916,24 @@
                         "title": "Tanvi Parekh",
                         "header_size": "h4",
                         "title_color": "#1a1614",
+                        "typography_typography": "custom",
                         "typography_font_family": "Cormorant Garamond",
                         "typography_font_weight": "600",
                         "typography_font_size": {
                           "unit": "px",
-                          "size": 16
-                        },
-                        "typography_typography": "custom"
+                          "size": 18
+                        }
                       }
                     },
                     {
-                      "id": "1cbca988",
+                      "id": "055a8531",
                       "elType": "widget",
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "<small>Ahmedabad &bull; Jewellery Collector</small>",
                         "text_color": "#9a7647",
+                        "typography_typography": "custom",
                         "typography_font_family": "Montserrat",
                         "typography_font_size": {
                           "unit": "px",
@@ -2738,8 +3942,7 @@
                         "typography_line_height": {
                           "unit": "em",
                           "size": 1.6
-                        },
-                        "typography_typography": "custom"
+                        }
                       }
                     }
                   ]
